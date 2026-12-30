@@ -88,3 +88,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-29 · [Pair-1.9.zip](history/1.9/Pair-1.9.zip)
 - 2026-12-29 · [VMV-1.9-results.md](history/1.9/VMV-1.9-results.md)
 
+## 2.0 · Frozen readers and the compatibility branch
+
+- 2026-12-29 · [Pair-2.0.html](history/2.0/Pair-2.0.html)
+- 2026-12-29 · [Pair-2.0.zip](history/2.0/Pair-2.0.zip)
+- 2026-12-29 · [VMV-2.0-results.md](history/2.0/VMV-2.0-results.md)
+
