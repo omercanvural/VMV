@@ -12,3 +12,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-27 · [Pair-0.2.md](history/0.2/Pair-0.2.md)
 - 2026-12-27 · [pair02.py](history/0.2/pair02.py)
 
+## 0.3 · Neural communication across learners
+
+- 2026-12-27 · [Pair-0.3-signals.png](history/0.3/Pair-0.3-signals.png)
+- 2026-12-27 · [Pair-0.3.md](history/0.3/Pair-0.3.md)
+- 2026-12-27 · [pair03.py](history/0.3/pair03.py)
+
