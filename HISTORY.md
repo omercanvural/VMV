@@ -100,3 +100,10 @@ The historical commits import the saved releases in version order. They are a re
 - [Report](Pair-2.1/RESULTS.md) and [interactive lab](Pair-2.1/Pair-2.1.html)
 - [Source and reproducibility guide](Pair-2.1/README.md) and [complete measurements](Pair-2.1/runs)
 - [Checkpoints imported from 2.0](Pair-2.1/past) and [current file checksums](CURRENT-SHA256SUMS)
+
+## 2.2 · Clarification in VMV
+
+- [Experimental plan](Pair-2.2/PLAN.md) and [question format](Pair-2.2/PROTOCOL.md)
+- [Results and limits](Pair-2.2/RESULTS.md) and [offline lab](Pair-2.2/Pair-2.2.html)
+- [Reproduction guide](Pair-2.2/README.md), [complete measurements](Pair-2.2/runs) and [verification](Pair-2.2/verify.py)
+- [21-action reader provenance](Pair-2.2/small/manifest.json) and [full reader and speaker provenance](Pair-2.2/frozen/manifest.json)

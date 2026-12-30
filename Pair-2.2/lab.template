@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>VMV 2.2 · A question in VMV</title>
+<style>
+:root{font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#182e32;background:#f1f5f2;--green:#00614e;--line:#cedbd5;--muted:#496367;--aqua:#94f3ce;--dark:#12373b;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}main,header,footer{width:min(1090px,93%);margin:auto}
+header,.row,.space,.exchange{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.space,header,.exchange{justify-content:space-between}
+header{padding:18px 0;border-bottom:1px solid var(--line)}header b{font-size:23px;letter-spacing:-1px}
+small,.note,header span,footer,summary{color:var(--muted);font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.8vw,58px);line-height:1.1;letter-spacing:-.055em;font-weight:690}
+h2{font-size:21px;letter-spacing:-.03em}h3{font-size:17px;letter-spacing:-.02em}
+.intro{padding:28px 0 22px}.intro p{margin-top:10px;max-width:770px;font-size:17px;color:var(--muted)}
+button,select{border:1px solid #b8ccc3;border-radius:10px;background:#fff;font:600 15px system-ui;color:inherit;padding:9px 14px;cursor:pointer;min-height:42px}
+button:hover,select:hover{border-color:var(--green)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e78b4b;outline-offset:3px}
+button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.grid,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:17px 0 26px}
+.panel,.metric,details{padding:23px;border:1px solid var(--line);border-radius:18px;background:white;min-width:0}
+label{font-size:14px;font-weight:550}select{margin-left:6px}
+#counter,header span,#score,td,.exchange b,code,#word,#steps,#known b,.metric b{font-family:var(--mono);font-variant-numeric:tabular-nums}
+#counter{min-width:83px;text-align:center;font-size:14px}
+#word{font-size:34px;letter-spacing:-1.5px}
+.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:720;color:var(--muted)}
+.block{background:#edf4ef;border-radius:12px;padding:14px 16px;margin-top:12px}
+code{font-size:18px}#known{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:17px 0}
+#known div{text-align:center;padding:8px 2px;background:#e1f5ea;border-radius:11px;color:var(--green)}
+#known b{display:block;font-size:26px}#known .unknown{background:#f5f4f0;color:#8d6630}
+#ask{background:var(--green);color:white;margin-top:14px;font-family:var(--mono);width:100%;font-size:18px}
+#ask:hover{background:#004c40}.right{background:var(--dark);color:#f7fffc;border:0}
+.right small,.right .note,.right .eyebrow{color:#bdd2ce}
+.right button{background:transparent;color:white;border:1px solid #527473;font-size:13px}
+.exchange{background:#214b4f;border-radius:10px;padding:12px 16px;margin-top:8px;font-size:14px}
+.exchange b{font-size:20px;margin-left:5px;color:var(--aqua)}#steps{color:var(--aqua);font-size:27px;display:block;margin:3px 0}
+#score{margin:10px 0 14px;color:var(--aqua);font-size:14px}
+#outcome{margin:24px auto 12px;max-width:325px;text-align:center}
+#outcome svg{width:210px;max-width:100%;color:var(--aqua);display:block;margin:0 auto 16px}
+#outcome p{margin-top:7px}#checks .space{margin-top:18px}
+table{border-collapse:collapse;width:100%;text-align:left;margin-top:8px}th{font-size:12px;font-weight:500;color:#bdd2ce}
+th,td{padding:6px 2px;border-bottom:1px solid #3d5b60}td{font-size:15px}td:last-child{color:var(--aqua)}
+.metrics{grid-template-columns:repeat(3,1fr);margin:12px 0}.metric{padding:17px 20px}.metric b{font-size:25px;display:block;margin:5px 0;color:var(--green)}
+details{padding:14px 19px;margin:12px 0}summary{cursor:pointer;font-weight:680}details p{margin-top:10px;font-size:15px}
+footer{padding:12px 0 28px}
+@media(max-width:850px){.grid,.metrics{grid-template-columns:1fr}.panel{padding:19px}.intro{padding-top:18px}.space.controls{justify-content:flex-start}.controls>div{gap:6px}select{padding:8px}.block code{font-size:16px}}
+@media(max-width:455px){.panel{padding:15px}.row,.space{gap:8px}header{padding:11px 0}header span{font-size:12px}label{display:flex;flex-direction:column;gap:4px}select{margin:0}button{font-size:14px;padding:9px 11px}.block{padding:12px}#known small,th{font-size:11px}td,.block code{font-size:14px}.intro p{font-size:15px}.grid{gap:10px}.exchange{padding:9px}.exchange b{font-size:17px}#score{font-size:13px}}
+</style></head><body>
+<header><div class="row"><b>VMV</b><span>2.2 / PAIR</span></div><span>PRIVATE · OFFLINE LAB</span></header>
+<main>
+<section class="intro"><h1>A question in VMV</h1><p>Give a reader with 21 familiar actions a word it has never seen. Let it ask a 2.1 speaker for the missing outputs, then watch it build the meaning from actions it already knows.</p></section>
+<div class="space controls">
+<div class="row"><label>Reader<select id="reader"></select></label><label>Lineage<select id="line"></select></label></div>
+<div class="row"><button id="seen">One example</button><button id="cold">No example</button></div>
+<div class="row"><button id="prev" aria-label="Previous word">←</button><span id="counter"></span><button id="next" aria-label="Next word">→</button></div>
+</div>
+<div class="grid">
+<section class="panel"><div class="space"><h2>Unfamiliar word</h2><b id="word"></b></div>
+<div class="block" id="example"><div class="space"><span class="eyebrow">Observed command</span><code id="phrase"></code></div>
+<div class="space" style="margin-top:8px"><span class="note">State change</span><code><span id="start"></span> → <span id="end"></span></code></div></div>
+<div class="block" id="empty" hidden>No example supplied. Each question covers two inputs.</div>
+<div id="known"></div><p class="note" id="note"></p>
+<button id="ask"></button>
+</section>
+<section class="panel right" aria-live="polite"><div class="space"><h2>Conversation</h2><button id="restart">Reset</button></div>
+<div id="log"></div><div id="score"></div>
+<div id="outcome">
+<svg viewBox="0 0 240 82" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="12" y="11" width="56" height="60" rx="13"/><rect x="172" y="11" width="56" height="60" rx="13"/><path d="M80 28h78l-8-8m8 8-8 8M160 54H82l8-8m-8 8 8 8" stroke-linecap="round"/><g fill="currentColor" stroke="none"><circle cx="30" cy="33" r="4"/><circle cx="50" cy="33" r="4"/><circle cx="190" cy="50" r="4"/><circle cx="210" cy="50" r="4"/></g><path d="M26 52h28m132-21h28" stroke-linecap="round"/></svg>
+<h3>Can the reader use the word?</h3><p class="note">Complete the exchange to try four new commands with the same word.</p></div>
+<div id="checks" hidden><span class="eyebrow">Familiar sequence</span><b id="steps"></b><small id="count"></small>
+<div class="space"><h3>Fresh commands</h3><small id="hits"></small></div><table><thead><tr><th>Command</th><th>Input</th><th>Prediction</th><th>Exact</th></tr></thead><tbody id="tests"></tbody></table></div>
+</section>
+</div>
+<h2>What the trials showed</h2>
+<section class="metrics">
+<div class="metric"><h3>New meanings</h3><b>18,800 / 18,800</b><p class="note">All 80 small readers passed all four commands per trial. With the example, 410 trials needed no question. The rest needed one.</p></div>
+<div class="metric"><h3>New names</h3><b>99.70%</b><p class="note">On 176 readers with 256 actions, 44,922 of 45,056 fresh trials passed with an example and at most one question.</p></div>
+<div class="metric"><h3>Grammar also changed</h3><b>15.57 → 41.96%</b><p class="note">Clarification fixed every changed name. Most full 2.1 commands still failed on 2.0 readers when word order or structure changed.</p></div>
+</section>
+<details><summary>How do the questions work?</summary><p>In a question ending in 4, the preceding digits are inputs. A question ending in 6 asks for all inputs except the first digit, in ascending order. The reply lists outputs in that order. The current word is already in focus.</p><p>Each question and each reply uses one isolated o200k_base token. The counter omits the initial word, transport headers and any example. An example costs 7.11 tokens on average here. If you have to request an example, two direct questions are cheaper.</p></details>
+<details><summary>What runs here, and what is fixed?</summary><p>All 80 historical readers run locally with frozen weights. The speaker uses its isolated action predictions. A programmed routine chooses the questions and searches for a sequence of familiar actions. It discards the sequence on reset. No translation list goes to the reader.</p><p>Each word acts independently on one digit with four possible inputs. A complete exchange supplies the entire behavior across those four inputs. The reader then applies that behavior in different commands. The experiment tests this particular task and assumes familiar grammar.</p></details>
+</main><footer>VMV 2.2 · Eight lineages · 235 meanings outside the original vocabulary · All data embedded</footer>
+<script>const db=/*DATA*/;
+/*SCRIPT*/</script></body></html>

@@ -1,13 +1,14 @@
 # VMV · Pair
 
-A private research repository for experiments in compact communication, language evolution and learning from feedback. It includes the saved release history from Pair 0.1 through VMV 2.0, followed by the full VMV 2.1 source and results. No site has been published. Keep the repository private until the owner explicitly chooses to release it.
+A private research repository for experiments in compact communication, language evolution and learning from feedback. It includes the saved release history from Pair 0.1 through VMV 2.0, followed by the full VMV 2.1 and 2.2 source and results. No site has been published. Keep the repository private until the owner explicitly chooses to release it.
 
 ## Start here
 
 - [Current interactive lab](dist/index.html) runs offline in a desktop or mobile browser.
-- [Latest results](Pair-2.1/RESULTS.md) compare freely evolving and guarded dialects on unchanged historical readers.
-- [Run the experiments](Pair-2.1/README.md) explains training, execution and verification.
-- [Language specification](Pair-2.1/PROTOCOL.md) describes the three-operation interpreter and message formats.
+- [Latest results](Pair-2.2/RESULTS.md) measure how many VMV questions older readers need for a new word.
+- [Run the experiments](Pair-2.2/README.md) explains dialogue, execution and verification.
+- [Clarification protocol](Pair-2.2/PROTOCOL.md) defines the short questions and behavioral replies.
+- [VMV 2.1 specification](Pair-2.1/PROTOCOL.md) describes the three-operation interpreter and message formats.
 - [Release history](HISTORY.md) indexes every earlier saved project file and the current source.
 
 ## Research history
@@ -26,4 +27,4 @@ sha256sum -c SHA256SUMS
 sha256sum -c CURRENT-SHA256SUMS
 ```
 
-Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. The current project is expanded for direct use. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
+Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. The 2.1 and 2.2 projects are expanded for direct use. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
