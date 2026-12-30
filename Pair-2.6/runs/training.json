@@ -1,0 +1,440 @@
+{
+  "environment": {
+    "torch": "2.9.1+cpu",
+    "python": "3.12.16"
+  },
+  "train": 144,
+  "held": 112,
+  "unseen": 64,
+  "models": [
+    {
+      "seed": 2601,
+      "reader": 2401,
+      "source_sha256": "a2ce6ca232b7b8675aa413b23d5380b6eba8891f6ea8301d1ed077c0ff73d3bf",
+      "word_ok": 1024,
+      "route_ok": 32,
+      "gate": {
+        "params": 50,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 108,
+            "cpu": 0.006406
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 144,
+            "cpu": 0.020921
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 144,
+            "cpu": 0.031673
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 144,
+            "cpu": 0.048416
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 144,
+            "cpu": 0.082962
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 144,
+            "cpu": 0.141631
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 144,
+            "cpu": 0.362556
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 144,
+            "cpu": 0.644386
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 0.859399
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 1.07217
+          }
+        ],
+        "all_ok": 256,
+        "test_ok": 112,
+        "unseen_ok": 64
+      },
+      "flat": {
+        "params": 3364,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 42,
+            "cpu": 0.00513
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 61,
+            "cpu": 0.017699
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 91,
+            "cpu": 0.025864
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 100,
+            "cpu": 0.039369
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 100,
+            "cpu": 0.076743
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 107,
+            "cpu": 0.189706
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 131,
+            "cpu": 0.337376
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 141,
+            "cpu": 0.568299
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 0.7493
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 1.030495
+          }
+        ],
+        "all_ok": 215,
+        "test_ok": 71,
+        "unseen_ok": 36
+      }
+    },
+    {
+      "seed": 2602,
+      "reader": 2402,
+      "source_sha256": "5a6b633531f8c296c35afb125826bcf42fa9ad6dd7e1f12215a157cace89ca90",
+      "word_ok": 1024,
+      "route_ok": 32,
+      "gate": {
+        "params": 50,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 56,
+            "cpu": 0.001713
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 108,
+            "cpu": 0.004906
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 108,
+            "cpu": 0.00814
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 108,
+            "cpu": 0.018417
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 144,
+            "cpu": 0.037807
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 144,
+            "cpu": 0.081589
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 144,
+            "cpu": 0.1473
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 144,
+            "cpu": 0.36661
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 0.502407
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 0.620397
+          }
+        ],
+        "all_ok": 256,
+        "test_ok": 112,
+        "unseen_ok": 64
+      },
+      "flat": {
+        "params": 3364,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 59,
+            "cpu": 0.001488
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 69,
+            "cpu": 0.005541
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 88,
+            "cpu": 0.00953
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 107,
+            "cpu": 0.019642
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 108,
+            "cpu": 0.039382
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 108,
+            "cpu": 0.186215
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 129,
+            "cpu": 0.350632
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 141,
+            "cpu": 0.515237
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 0.755386
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 0.971665
+          }
+        ],
+        "all_ok": 220,
+        "test_ok": 76,
+        "unseen_ok": 39
+      }
+    },
+    {
+      "seed": 2603,
+      "reader": 2403,
+      "source_sha256": "0c7e6a96665148e2b31fd40404e739a774b13ef6e6ba69c8655dace244f60c95",
+      "word_ok": 1024,
+      "route_ok": 32,
+      "gate": {
+        "params": 50,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 36,
+            "cpu": 0.001581
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 100,
+            "cpu": 0.007329
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 108,
+            "cpu": 0.011251
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 108,
+            "cpu": 0.020713
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 144,
+            "cpu": 0.034221
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 144,
+            "cpu": 0.06987
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 144,
+            "cpu": 0.285657
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 144,
+            "cpu": 0.521538
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 0.707285
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 0.986886
+          }
+        ],
+        "all_ok": 256,
+        "test_ok": 112,
+        "unseen_ok": 64
+      },
+      "flat": {
+        "params": 3364,
+        "curve": [
+          {
+            "step": 1,
+            "examples": 64,
+            "train": 57,
+            "cpu": 0.004222
+          },
+          {
+            "step": 5,
+            "examples": 320,
+            "train": 80,
+            "cpu": 0.012914
+          },
+          {
+            "step": 10,
+            "examples": 640,
+            "train": 96,
+            "cpu": 0.022496
+          },
+          {
+            "step": 20,
+            "examples": 1280,
+            "train": 106,
+            "cpu": 0.052637
+          },
+          {
+            "step": 40,
+            "examples": 2560,
+            "train": 108,
+            "cpu": 0.10307
+          },
+          {
+            "step": 80,
+            "examples": 5120,
+            "train": 111,
+            "cpu": 0.21072
+          },
+          {
+            "step": 150,
+            "examples": 9600,
+            "train": 130,
+            "cpu": 0.370092
+          },
+          {
+            "step": 300,
+            "examples": 19200,
+            "train": 144,
+            "cpu": 0.721299
+          },
+          {
+            "step": 450,
+            "examples": 28800,
+            "train": 144,
+            "cpu": 1.157256
+          },
+          {
+            "step": 600,
+            "examples": 38400,
+            "train": 144,
+            "cpu": 1.679276
+          }
+        ],
+        "all_ok": 222,
+        "test_ok": 78,
+        "unseen_ok": 40
+      }
+    }
+  ]
+}

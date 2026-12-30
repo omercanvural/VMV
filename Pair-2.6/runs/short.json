@@ -1,0 +1,80 @@
+{
+  "patterns": 7,
+  "distinct": 1,
+  "by_reader": {
+    "2601": {
+      "n": 209475,
+      "exact": 209475,
+      "prefixes": 621225,
+      "missing": 0,
+      "extra": 0,
+      "lossy": 206605
+    },
+    "2602": {
+      "n": 209475,
+      "exact": 209475,
+      "prefixes": 621225,
+      "missing": 0,
+      "extra": 0,
+      "lossy": 206605
+    },
+    "2603": {
+      "n": 209475,
+      "exact": 209475,
+      "prefixes": 621225,
+      "missing": 0,
+      "extra": 0,
+      "lossy": 206605
+    }
+  },
+  "examples": [
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbcc",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbce",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbci",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbcl",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbcn",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbcp",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0dbbcs",
+      "truth": "db",
+      "actual": "db",
+      "marginal": "dd"
+    },
+    {
+      "wire": "YYaaXXZXaaXhhCC0hbbcc",
+      "truth": "hb",
+      "actual": "hb",
+      "marginal": "hd"
+    }
+  ]
+}

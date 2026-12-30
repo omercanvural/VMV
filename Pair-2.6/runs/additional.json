@@ -1,0 +1,16 @@
+{
+  "support_images": 1048576,
+  "unions": 65536,
+  "diagonals": 16,
+  "packed_checks": 393216,
+  "two_way": 375001,
+  "three_way": 124999,
+  "log10_combinations": 172526.2291226917,
+  "input_sha256": "c799a84f89fcce936caeb19c00e4c51ef376a94712f7c27864c70d65608f11ba",
+  "output_sha256": "bbb204d1ed2c57399abc31d62a67828e289fadc1e17f49d49cb45161d39ced1e",
+  "exact": {
+    "2601": 1000000,
+    "2602": 1000000,
+    "2603": 1000000
+  }
+}

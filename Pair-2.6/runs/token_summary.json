@@ -1,0 +1,65 @@
+{
+  "qwen_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "source": "Qwen/Qwen3-0.6B",
+  "encoders": [
+    "js-tiktoken 1.0.21 o200k_base",
+    "tokenizers 0.22.2"
+  ],
+  "single_payloads": 277,
+  "groups": [
+    {
+      "frames": 1,
+      "trials": 320,
+      "framed": 14871,
+      "o": 12391,
+      "q": 12819,
+      "o_body": 640,
+      "q_body": 640
+    },
+    {
+      "frames": 6,
+      "trials": 320,
+      "framed": 18071,
+      "o": 14353,
+      "q": 14896,
+      "o_body": 2524,
+      "q_body": 2666
+    },
+    {
+      "frames": 7,
+      "trials": 320,
+      "framed": 18711,
+      "o": 14772,
+      "q": 15330,
+      "o_body": 2947,
+      "q_body": 3116
+    },
+    {
+      "frames": 31,
+      "trials": 320,
+      "framed": 34071,
+      "o": 24154,
+      "q": 25554,
+      "o_body": 12318,
+      "q_body": 13312
+    },
+    {
+      "frames": 64,
+      "trials": 320,
+      "framed": 55191,
+      "o": 36978,
+      "q": 39369,
+      "o_body": 25149,
+      "q_body": 27146
+    },
+    {
+      "frames": 257,
+      "trials": 320,
+      "framed": 178711,
+      "o": 111487,
+      "q": 120290,
+      "o_body": 99660,
+      "q_body": 108065
+    }
+  ]
+}

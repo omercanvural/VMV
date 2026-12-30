@@ -1,0 +1,26 @@
+{
+  "2601": {
+    "n": 1920,
+    "exact": 1920,
+    "flat": 670,
+    "marginal": 1691,
+    "prefixes": 117120,
+    "local_programs": 320
+  },
+  "2602": {
+    "n": 1920,
+    "exact": 1920,
+    "flat": 698,
+    "marginal": 1691,
+    "prefixes": 117120,
+    "local_programs": 320
+  },
+  "2603": {
+    "n": 1920,
+    "exact": 1920,
+    "flat": 700,
+    "marginal": 1691,
+    "prefixes": 117120,
+    "local_programs": 320
+  }
+}

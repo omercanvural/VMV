@@ -1,0 +1,29 @@
+{
+  "generator_seed": 265104,
+  "tables": 1024,
+  "contexts": 64,
+  "expr_chars": 123,
+  "conditions": 15,
+  "expr_sha256": "89f530289ab906cdc7ae172da96076eb5cec9b29dd61953c5896e4cba21488fe",
+  "positions": 729,
+  "streams": 6,
+  "frames": 730,
+  "trials_per_seed": 4374,
+  "scores": {
+    "2601": {
+      "tables_exact": 1024,
+      "selections_exact": 4374,
+      "distinct_signatures": 729
+    },
+    "2602": {
+      "tables_exact": 1024,
+      "selections_exact": 4374,
+      "distinct_signatures": 729
+    },
+    "2603": {
+      "tables_exact": 1024,
+      "selections_exact": 4374,
+      "distinct_signatures": 729
+    }
+  }
+}

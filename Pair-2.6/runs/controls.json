@@ -1,0 +1,50 @@
+{
+  "malformed": [
+    "",
+    "0bab",
+    "Y0",
+    "Y0b",
+    "Y0bb",
+    "Y0acb",
+    "Y0baa",
+    "Y0da",
+    "Y0tdb",
+    "Y0tab0",
+    "X0tcb",
+    "X0tbb",
+    "C0tab",
+    "XX0tab",
+    "aa0tab",
+    "Xq0tab",
+    "Xh0tab",
+    "Y0tbbca",
+    "1X0tab",
+    "XL0tab",
+    "Y0tccbbaa",
+    "Y0Aab",
+    "XYZC0tab"
+  ],
+  "faults": [
+    {
+      "seed": 2601,
+      "changed_cells": 1,
+      "word": "bo",
+      "frames": 4096,
+      "wrong": 4096
+    },
+    {
+      "seed": 2602,
+      "changed_cells": 1,
+      "word": "bo",
+      "frames": 4096,
+      "wrong": 4096
+    },
+    {
+      "seed": 2603,
+      "changed_cells": 1,
+      "word": "bo",
+      "frames": 4096,
+      "wrong": 4096
+    }
+  ]
+}

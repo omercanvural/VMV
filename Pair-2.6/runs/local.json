@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 2601,
+    "word_functions": 256,
+    "conditional_cases": 256
+  },
+  {
+    "seed": 2602,
+    "word_functions": 256,
+    "conditional_cases": 256
+  },
+  {
+    "seed": 2603,
+    "word_functions": 256,
+    "conditional_cases": 256
+  }
+]

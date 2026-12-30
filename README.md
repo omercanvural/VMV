@@ -1,23 +1,24 @@
 # VMV · Pair
 
-VMV is an experimental language for models. Can two models that learned different vocabularies still cooperate after a few short questions? This repository follows that idea from token counts to small neural readers, evolving speakers and controlled experiments with Qwen.
+VMV is an experimental language for models. How much can a small reader do with a shared vocabulary, and what happens to accuracy as messages grow? This project follows those questions from token counts to evolving speakers, neural readers and controlled experiments with Qwen.
 
-**[Try the offline lab](Pair-2.5/Pair-2.5.html) · [Read the results](Pair-2.5/RESULTS.md) · [Reproduce VMV 2.5](Pair-2.5/README.md) · [Browse all releases](HISTORY.md)**
+**[Try the offline lab](Pair-2.6/Pair-2.6.html) · [Read the results](Pair-2.6/RESULTS.md) · [Reproduce VMV 2.6](Pair-2.6/README.md) · [Browse all releases](HISTORY.md)**
 
-Download the HTML file and open it locally. It contains three trained readers. No API key, server or model download is required.
+Download the HTML file and open it locally. The lab runs without an API key, server or model download.
 
-## Two letters, one token
+## VMV 2.6 · Remembering an unknown
 
-In VMV 2.5 the two letters in `rc` describe four small operations. The first tells the reader where to send 0 and 1. The second does the same for 2 and 3. A speaker can leave part of a word out and let the reader ask for it. Grammar replies use the same idea to describe how words apply to six output positions.
+Imagine saving a digit that could be 0 or 1, then comparing it with itself. The answer is certain, even though the digit is unknown. Try `YYaaXXZXaaXhhCC0dbbcc` in the lab. A reader that remembers just two separate sets allows a false answer. A reader that keeps the link between them gets it right.
 
-| Test | VMV 2.4 | VMV 2.5 with full names |
-|---|---:|---:|
-| Exact historical execution across seven generations | 95.66% | 100% |
-| Clarification exchanges per command | 9.27 | 2.00 |
-| Command and dialogue tokens, o200k_base | 22.66 | 8.11 |
-| Command and dialogue tokens, Qwen3-0.6B | 26.67 | 8.11 |
+The new interpreter combines the 256 two-letter words from 2.5 with a learned equality decision, conditional expressions and a stack. Each step emits the exact set of possible digits. The parser and memory are explicit. The model supplies the local predictions.
 
-These are results on a finite synthetic task with shared framing. The trained reader sees individual letters. Token counts reflect separately transmitted messages. The [study](Pair-2.5/RESULTS.md) separates the benefits of spelling from the effects of training and reports where the evolutionary approach fell short.
+| Whole-message test | Exact results |
+|---|---:|
+| All valid patterns and input sets through three steps for one comparison rule | 209,475 / 209,475 |
+| 320 expressions at six lengths, per reader | 1,920 / 1,920 |
+| Stress tests up to one million steps across three readers | 72 / 72 |
+
+All three readers also executed 1,024 newly generated local rules correctly without retraining. The [analysis](Pair-2.6/THEORY.md) explains the finite set of local functions, why exact execution extends to arbitrary finite lengths under stated assumptions and why reversal requires growing memory. These are results on a synthetic symbolic task. [Token costs, failures and controls](Pair-2.6/RESULTS.md) are included.
 
 ## Getting started
 
@@ -31,6 +32,7 @@ Then follow the instructions for the release you want. The offline labs run with
 
 ## Earlier experiments
 
+- [VMV 2.5](Pair-2.5/RESULTS.md) introduced reusable two-letter replies and tested eight generations of speaker selection.
 - [VMV 2.4](Pair-2.4/RESULTS.md) trained small transformers to choose their own questions.
 - [VMV 2.3](Pair-2.3/RESULTS.md) introduced grammar questions and tested Qwen3 directly.
 - [VMV 2.2](Pair-2.2/RESULTS.md) studied clarification of unfamiliar words.
@@ -41,7 +43,7 @@ Then follow the instructions for the release you want. The offline labs run with
 
 The original question was whether a language designed for models could make better use of tokens, while preserving uncertainty and relying less on human-language conventions. The early Pair experiments tested compact notations, symbols and decision tasks. Later studies moved to communication between learners, then the VMV six-position task and generational transmission. The current experiments ask how a learner can join an evolving language and how earlier readers can continue to execute commands.
 
-The commit sequence imports existing releases in chronological order, with one milestone per saved version. It preserves research outputs and summaries. It is not a verbatim transcript or a recovery of unsaved intermediate work. No files for 0.6, 0.8 or 0.9 were present among the saved artifacts. The 1.7 benchmark draft and 1.5 subagent trial are included with their matching releases.
+Through 2.5, the commit sequence imports existing releases in chronological order, with one milestone per saved version. It preserves research outputs and summaries. It is not a verbatim transcript or a recovery of unsaved intermediate work. No files for 0.6, 0.8 or 0.9 were present among the saved artifacts. The 1.7 benchmark draft and 1.5 subagent trial are included with their matching releases.
 
 ## Archive integrity
 
@@ -53,7 +55,7 @@ sha256sum -c SHA256SUMS
 sha256sum -c CURRENT-SHA256SUMS
 ```
 
-Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.5 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
+Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.6 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
 
 ## License
 
