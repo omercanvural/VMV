@@ -33,3 +33,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-28 · [Pair-0.7-benchmark.zip](history/0.7/Pair-0.7-benchmark.zip)
 - 2026-12-28 · [Pair-0.7.html](history/0.7/Pair-0.7.html)
 
+## 1.0 · Declarative rules and contradictory evidence
+
+- 2026-12-28 · [Pair-1.0.html](history/1.0/Pair-1.0.html)
+- 2026-12-28 · [Pair-1.0.zip](history/1.0/Pair-1.0.zip)
+
