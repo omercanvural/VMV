@@ -18,3 +18,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-27 · [Pair-0.3.md](history/0.3/Pair-0.3.md)
 - 2026-12-27 · [pair03.py](history/0.3/pair03.py)
 
+## 0.4 · Decisions per token
+
+- 2026-12-27 · [Pair-0.4-benchmark.zip](history/0.4/Pair-0.4-benchmark.zip)
+- 2026-12-27 · [Pair-0.4.html](history/0.4/Pair-0.4.html)
+
