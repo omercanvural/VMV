@@ -1,0 +1,20 @@
+{
+  "expression": {
+    "characters": 123,
+    "n": 1024,
+    "o200k": 67.624,
+    "qwen": 77.8662
+  },
+  "root_table": {
+    "characters": 32,
+    "n": 1024,
+    "o200k": 14.9463,
+    "qwen": 15.3867
+  },
+  "hex_table": {
+    "characters": 32,
+    "n": 1024,
+    "o200k": 18.6035,
+    "qwen": 28.3203
+  }
+}

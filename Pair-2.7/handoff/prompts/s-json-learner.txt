@@ -1,0 +1,29 @@
+No tools or external help. Apply each rule to the corresponding line of XYZ triples. Inputs are digits X,Y,Z from 0 to 3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Use this compact JSON form for “if X equals Y use Z via 2031 else X via 1320”.
+["X","Y","Z","2031","X","1320"]
+Return only one string of eight result digits per line in order, no spaces, numbering or fences.
+Rules
+["X","Z","X","2103","X","0132"]
+["Y","Z","X","2130","X","1023"]
+["X","Z","X","1203","Y","3201"]
+["X","Z","Y","0312","X","1320"]
+["X","Y","X","1230","Y","0213"]
+["X","Y","Z","3021","Y","3102"]
+["Y","Z","X","2130","X","1203"]
+["Y","Z","Y","1320","X","2103"]
+["X","Y","X","0321","Z","0231"]
+["X","Y","Z","1320","X","3012"]
+["X","Z","X","1032","X","3210"]
+["X","Y","Z","2130","Z","3102"]
+Inputs
+303 301 331 102 020 321 010 000
+311 222 103 111 113 233 121 303
+131 111 200 312 331 333 010 220
+131 323 311 233 111 332 333 322
+222 111 232 303 120 333 202 332
+202 331 123 022 002 301 003 111
+232 031 300 112 130 100 333 022
+021 122 102 211 231 333 022 123
+033 022 113 230 310 112 002 221
+100 321 221 202 002 113 331 131
+323 100 033 222 030 122 223 202
+001 212 211 111 223 102 133 333

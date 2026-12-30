@@ -134,3 +134,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-30 · [Study plan](Pair-2.6/PLAN.md), [results](Pair-2.6/RESULTS.md) and [scope of the exactness argument](Pair-2.6/THEORY.md)
 - [Offline lab](Pair-2.6/Pair-2.6.html), [reproduction guide](Pair-2.6/README.md), [interpreter](Pair-2.6/vmv26.py) and [training code](Pair-2.6/train.py)
 - [Mixed trials](Pair-2.6/runs/mixed.csv), [stress runs](Pair-2.6/runs/stress.csv), [token counts](Pair-2.6/runs/tokens.csv) and [exploratory constructions](Pair-2.6/runs/expansion.json)
+
+## 2.7 · Teaching new rules without retraining
+
+- 2026-12-30 · [Findings](Pair-2.7/RESULTS.md), [reproduction](Pair-2.7/README.md) and [offline comparison](Pair-2.7/Pair-2.7.html)
+- [Two-model plan](Pair-2.7/handoff/PLAN.md), [prompts](Pair-2.7/handoff/prompts), [responses](Pair-2.7/handoff/responses), [scores](Pair-2.7/handoff/scores.json) and [token counts](Pair-2.7/handoff/tokens.json)
+- [Symbolic experiment](Pair-2.7/PLAN.md), [follow-ups](Pair-2.7/EXTENSION.md), [deeper search](Pair-2.7/DEPTH.md), [raw runs](Pair-2.7/runs) and [arithmetic substitution](Pair-2.7/ablation.py)

@@ -1,37 +1,45 @@
-# VMV · Pair
+# VMV · Can models teach each other more efficiently?
 
-VMV is an experimental language for models. How much can a small reader do with a shared vocabulary, and what happens to accuracy as messages grow? This project follows those questions from token counts to evolving speakers, neural readers and controlled experiments with Qwen.
+**Hypothesis.** A shared, compact notation could let models transfer new rules without retraining, using fewer tokens per correct result than familiar formats.
 
-**[Try the offline lab](Pair-2.6/Pair-2.6.html) · [Read the results](Pair-2.6/RESULTS.md) · [Reproduce VMV 2.6](Pair-2.6/README.md) · [Browse all releases](HISTORY.md)**
+**Current verdict.** Compact JSON won our first two-model pilot. VMV had the shortest messages, but lost accuracy. Programmed VMV agents achieved perfect transfer on a constrained task. Their learned tables could be replaced with ordinary arithmetic with identical results.
 
-Download the HTML file and open it locally. The lab runs without an API key, server or model download.
+[Read the 2.7 study](Pair-2.7/RESULTS.md) · [Inspect each handoff offline](Pair-2.7/Pair-2.7.html) · [Reproduce the results](Pair-2.7/README.md) · [Research history](HISTORY.md)
 
-## VMV 2.6 · Remembering an unknown
+## What we measured
 
-Imagine saving a digit that could be 0 or 1, then comparing it with itself. The answer is certain, even though the digit is unknown. Try `YYaaXXZXaaXhhCC0dbbcc` in the lab. A reader that remembers just two separate sets allows a false answer. A reader that keeps the link between them gets it right.
+GPT-6.3 Astra and GPT-6.2 Sol traded roles. A teacher inferred 12 rules from examples. A learner received the teacher's answer and applied each rule to eight unseen inputs. An exact handoff required all eight answers. There were no corrections or weight updates. Each format used both directions.
 
-The new interpreter combines the 256 two-letter words from 2.5 with a learned equality decision, conditional expressions and a stack. Each step emits the exact set of possible digits. The parser and memory are explicit. The model supplies the local predictions.
+| Format | Exact handoffs | Visible o200k tokens | Correct rules per 1,000 tokens |
+|---|---:|---:|---:|
+| Compact JSON | **24/24** | 2,522 | **9.52** |
+| Python | 23/24 | 2,622 | 8.77 |
+| Terse English | 23/24 | 2,624 | 8.77 |
+| VMV | 21/24 | **2,408** | 8.72 |
 
-| Whole-message test | Exact results |
-|---|---:|
-| All valid patterns and input sets through three steps for one comparison rule | 209,475 / 209,475 |
-| 320 expressions at six lengths, per reader | 1,920 / 1,920 |
-| Stress tests up to one million steps across three readers | 72 / 72 |
+The counts include both experimental prompts and both final replies. We could not measure hidden reasoning or billed usage. The [results](Pair-2.7/RESULTS.md) also show a second tokenizer, one extra status message outside the English handoff and each failure. There were only 12 distinct tasks, with one batch per direction and format. A larger test on new tasks is needed to establish whether the ranking holds.
 
-All three readers also executed 1,024 newly generated local rules correctly without retraining. The [analysis](Pair-2.6/THEORY.md) explains the finite set of local functions, why exact execution extends to arbitrary finite lengths under stated assumptions and why reversal requires growing memory. These are results on a synthetic symbolic task. [Token costs, failures and controls](Pair-2.6/RESULTS.md) are included.
+## What remains open
 
-## Getting started
+Can models benefit from VMV after the initial teaching cost is spread across many exchanges? We have no evidence yet of faster general reasoning, independent grammar discovery or better judgment. The [symbolic experiment](Pair-2.7/PLAN.md) demonstrated what an explicit search procedure can do with shared operations. It also showed that a single unexpected answer can invalidate a lesson inferred from examples.
 
-For GitHub checkouts run the following once from the repository root with Python 3.12. It joins the numbered archives, restores binary data and checks the original hashes. Existing differing files are left untouched. The expanded distribution already contains these data.
+## Try the small checkout
+
+Download [Pair-2.7.html](Pair-2.7/Pair-2.7.html) and open it locally, or use a sparse clone to avoid downloading the historical archives. The quick checks use Python 3.12 and the standard library.
 
 ```sh
-python restore.py
+git clone --filter=blob:none --depth 1 --sparse https://github.com/omercanvural/VMV.git
+cd VMV
+git sparse-checkout set Pair-2.6 Pair-2.7
+python Pair-2.6/checks.py
+python Pair-2.7/verify.py
 ```
 
-Then follow the instructions for the release you want. The offline labs run without restoration.
+For a full clone, run `python restore.py` once from the repository root. This restores historical archives and binary data and checks the original file hashes. Earlier releases include their original documentation.
 
 ## Earlier experiments
 
+- [VMV 2.6](Pair-2.6/RESULTS.md) tested conditional expressions, exact uncertainty and long-range memory in a symbolic interpreter.
 - [VMV 2.5](Pair-2.5/RESULTS.md) introduced reusable two-letter replies and tested eight generations of speaker selection.
 - [VMV 2.4](Pair-2.4/RESULTS.md) trained small transformers to choose their own questions.
 - [VMV 2.3](Pair-2.3/RESULTS.md) introduced grammar questions and tested Qwen3 directly.
@@ -47,7 +55,7 @@ Through 2.5, the commit sequence imports existing releases in chronological orde
 
 ## Archive integrity
 
-Run the following from a clone. The first command reconstructs the original Pair-1.8.zip from two lossless chunks, then verifies the original archive digest. The second checks all tracked historical files. The third checks the current research package.
+Run the following after restoring a full clone. The first command reconstructs the original Pair-1.8.zip from two lossless chunks, then verifies the original archive digest. The second checks all tracked historical files. The third checks the current research package.
 
 ```sh
 python restore18.py
@@ -55,7 +63,7 @@ sha256sum -c SHA256SUMS
 sha256sum -c CURRENT-SHA256SUMS
 ```
 
-Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.6 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
+Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.7 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
 
 ## License
 

@@ -1,0 +1,12 @@
+If X equals Z use X via 2103 else X via 0132
+If Y equals Z use X via 2130 else X via 1023
+If X equals Z use X via 1203 else Y via 3201
+If X equals Z use Y via 0312 else X via 1320
+If X equals Y use X via 1230 else Y via 0213
+If X equals Y use Z via 3021 else Y via 3102
+If Y equals Z use X via 2130 else X via 1203
+If Y equals Z use Y via 1320 else X via 2103
+If X equals Y use X via 0321 else Z via 0231
+If X equals Y use Z via 1320 else X via 3012
+If X equals Z use X via 1032 else X via 3210
+If X equals Y use Z via 2130 else Z via 3102

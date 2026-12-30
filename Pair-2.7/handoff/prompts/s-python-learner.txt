@@ -1,0 +1,29 @@
+No tools or external help. Apply each rule to the corresponding line of XYZ triples. Inputs are digits X,Y,Z from 0 to 3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Use this Python form for “if X equals Y use Z via 2031 else X via 1320”.
+"2031"[Z] if X==Y else "1320"[X]
+Return only one string of eight result digits per line in order, no spaces, numbering or fences.
+Rules
+"2103"[X] if X==Z else "0132"[X]
+"2130"[X] if Y==Z else "1023"[X]
+"1203"[X] if X==Z else "3201"[Y]
+"0312"[Y] if X==Z else "1320"[X]
+"1230"[X] if X==Y else "0213"[Y]
+"3021"[Z] if X==Y else "3102"[Y]
+"2130"[X] if Y==Z else "1203"[X]
+"1320"[Y] if Y==Z else "2103"[X]
+"0321"[X] if X==Y else "0231"[Z]
+"1320"[Z] if X==Y else "3012"[X]
+"1032"[X] if X==Z else "3210"[X]
+"2130"[Z] if X==Y else "3102"[Z]
+Inputs
+303 301 331 102 020 321 010 000
+311 222 103 111 113 233 121 303
+131 111 200 312 331 333 010 220
+131 323 311 233 111 332 333 322
+222 111 232 303 120 333 202 332
+202 331 123 022 002 301 003 111
+232 031 300 112 130 100 333 022
+021 122 102 211 231 333 022 123
+033 022 113 230 310 112 002 221
+100 321 221 202 002 113 331 131
+323 100 033 222 030 122 223 202
+001 212 211 111 223 102 133 333

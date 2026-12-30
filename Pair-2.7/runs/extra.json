@@ -1,0 +1,31 @@
+{
+  "arrivals": 384,
+  "options": {
+    "flat": 272,
+    "chain": 32,
+    "packed": 80
+  },
+  "all_options": 1152,
+  "bound_exact": 384,
+  "calls": 6144,
+  "repairs": {
+    "random": {
+      "correct": 96,
+      "types": {
+        "U": 73,
+        "T": 23
+      }
+    },
+    "unasked": {
+      "correct": 96,
+      "types": {
+        "U": 96
+      }
+    }
+  },
+  "pressure": {
+    "failed": 59,
+    "split": 37
+  },
+  "transfers": 74
+}

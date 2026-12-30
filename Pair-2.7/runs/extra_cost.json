@@ -1,0 +1,30 @@
+{
+  "arrival_flat": {
+    "o200k": 25.3333,
+    "qwen": 26.2604
+  },
+  "arrival_chain": {
+    "o200k": 15.9688,
+    "qwen": 16.2396
+  },
+  "arrival_packed": {
+    "o200k": 18.3021,
+    "qwen": 18.7292
+  },
+  "arrival_selected": {
+    "o200k": 11.4271,
+    "qwen": 11.6562
+  },
+  "pressure": {
+    "o200k": 13.7027,
+    "qwen": 13.8378
+  },
+  "repair_random": {
+    "o200k": 34.625,
+    "qwen": 34.9167
+  },
+  "repair_unasked": {
+    "o200k": 32.1667,
+    "qwen": 32.3646
+  }
+}

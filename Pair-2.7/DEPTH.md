@@ -1,0 +1,5 @@
+# Exploratory decision lists
+
+The one-split follow-up solved 37 of the 96 full-constraint tasks. Before evaluating a more flexible search, set aside an additional 96 fresh tasks with seed 2711. Preserve separate scores for the original and fresh batches. No filtering or tuning against the fresh batch.
+
+Allow an ordered list of up to five equality tests from the same family. A matching test assigns a short feasible arm and removes those cells from the remaining problem. Keep at most 48 distinct residual sets per level, prioritized by the fewest remaining violations of a single arm, then spelling length. Check every finished rule for output balance, dependence on each input and all constraints. Stop at the first level with a valid result. The search is bounded and can fail. Score standalone performance on both sets, without fallback, and report transmission cost to both other readers. Use either the definition or a packed table by character length. A count of successful transfers alone would hide invention failures.
