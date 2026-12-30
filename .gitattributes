@@ -1,0 +1,4 @@
+history/** -text
+*.npz binary
+*.zip binary
+*.csv -text
