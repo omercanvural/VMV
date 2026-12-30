@@ -69,3 +69,10 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-29 · [Pair-1.6.html](history/1.6/Pair-1.6.html)
 - 2026-12-29 · [Pair-1.6.zip](history/1.6/Pair-1.6.zip)
 
+## 1.7 · Joint design, related work and benchmark draft
+
+- 2026-12-29 · [Pair-1.7.html](history/1.7/Pair-1.7.html)
+- 2026-12-29 · [Pair-1.7.zip](history/1.7/Pair-1.7.zip)
+- 2026-12-29 · [VMV-related-work.md](history/1.7/VMV-related-work.md)
+- 2026-12-29 · [vmv-benchmark-1.7-draft.zip](history/1.7/vmv-benchmark-1.7-draft.zip)
+
