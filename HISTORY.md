@@ -43,3 +43,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-28 · [Pair-1.1.html](history/1.1/Pair-1.1.html)
 - 2026-12-28 · [Pair-1.1.zip](history/1.1/Pair-1.1.zip)
 
+## 1.2 · Alphanumeric programs
+
+- 2026-12-28 · [Pair-1.2.html](history/1.2/Pair-1.2.html)
+- 2026-12-28 · [Pair-1.2.zip](history/1.2/Pair-1.2.zip)
+
