@@ -4,5 +4,8 @@ node_modules/
 .venv/
 .env*
 *.bundle
+/history/1.8/Pair-1.8.zip
 /history/1.7/Pair-1.7.zip
 /history/1.7/vmv-benchmark-1.7-draft.zip
+/history/1.8/Pair-1.8.zip.part1
+/history/1.8/Pair-1.8.zip.part2

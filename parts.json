@@ -12,5 +12,19 @@
       "history/1.7/vmv-benchmark-1.7-draft.zip.002"
     ],
     "sha256": "69ef241f6441cda429777402dd073340bd2cc5e01f5cb86528cd914ba827b063"
+  },
+  "history/1.8/Pair-1.8.zip.part1": {
+    "parts": [
+      "history/1.8/Pair-1.8.zip.part1.001",
+      "history/1.8/Pair-1.8.zip.part1.002"
+    ],
+    "sha256": "9c235d2391d2c9df21da5585b27810493f7d7b1b9d2c1b9387b3a73fcbab9310"
+  },
+  "history/1.8/Pair-1.8.zip.part2": {
+    "parts": [
+      "history/1.8/Pair-1.8.zip.part2.001",
+      "history/1.8/Pair-1.8.zip.part2.002"
+    ],
+    "sha256": "490c834a1dbe68d96dcc929c6ef5c1de34ccfc9e88e8b8a717d0479644b71482"
   }
 }

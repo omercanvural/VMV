@@ -76,3 +76,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-29 · [VMV-related-work.md](history/1.7/VMV-related-work.md)
 - 2026-12-29 · [vmv-benchmark-1.7-draft.zip](history/1.7/vmv-benchmark-1.7-draft.zip)
 
+## 1.8 · Learning from correctness signals
+
+- 2026-12-29 · [Pair-1.8.html](history/1.8/Pair-1.8.html)
+- 2026-12-29 · [Pair-1.8.zip.part1](history/1.8/Pair-1.8.zip.part1) and [Pair-1.8.zip.part2](history/1.8/Pair-1.8.zip.part2) · The original exceeds the remote’s 32 MiB file limit. Run `python restore18.py` at the root to reassemble and verify it.
+- 2026-12-29 · [VMV-1.8-results.md](history/1.8/VMV-1.8-results.md)
+
