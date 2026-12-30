@@ -1,0 +1,7 @@
+{
+  "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+  "threads": 6,
+  "seed": 42,
+  "temperature": 0,
+  "engine": "version: 0.6.0-dev (build 11541, commit f2918cabb)\nbuilt with GNU 11.4.0 for Linux x86_64"
+}

@@ -1,0 +1,375 @@
+{
+  "full": {
+    "commands": 60480,
+    "cases": 967680,
+    "raw": 120209,
+    "words": 375414,
+    "repaired": 967680,
+    "strict": 60480,
+    "routes": 60480,
+    "stale": 28100,
+    "reset": 967680,
+    "word_exchanges": 443520,
+    "role_exchanges": 120960,
+    "solo_exchanges": 161280,
+    "session_words": 40960,
+    "session_roles": 1440
+  },
+  "primary": {
+    "commands": 6048,
+    "cases": 96768,
+    "raw": 15070,
+    "words": 40602,
+    "repaired": 96768,
+    "strict": 6048,
+    "routes": 6048,
+    "stale": 2810,
+    "reset": 96768,
+    "word_exchanges": 44352,
+    "role_exchanges": 12096,
+    "solo_exchanges": 16128,
+    "session_words": 4096,
+    "session_roles": 144
+  },
+  "readers": {
+    "v17": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 139,
+      "words": 11755,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "v18": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 5503,
+      "words": 34093,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G0": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 5503,
+      "words": 34093,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G1": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 13734,
+      "words": 37909,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G2": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 17820,
+      "words": 45456,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G3": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 19172,
+      "words": 44695,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G4": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 19243,
+      "words": 46748,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "G5": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 18707,
+      "words": 45970,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "V2": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 15070,
+      "words": 40602,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    },
+    "B6": {
+      "commands": 6048,
+      "cases": 96768,
+      "raw": 5318,
+      "words": 34093,
+      "repaired": 96768,
+      "strict": 6048,
+      "routes": 6048,
+      "stale": 2810,
+      "reset": 96768,
+      "word_exchanges": 44352,
+      "role_exchanges": 12096,
+      "solo_exchanges": 16128,
+      "session_words": 4096,
+      "session_roles": 144
+    }
+  },
+  "role_rounds": {
+    "1": 1344,
+    "2": 3360,
+    "3": 1344
+  },
+  "session": {
+    "5": 8,
+    "4": 392,
+    "2": 1256,
+    "0": 4360,
+    "3": 24,
+    "6": 8
+  },
+  "exhaust": [
+    {
+      "arity": 2,
+      "patterns": 62,
+      "questions": 1,
+      "single": 1
+    },
+    {
+      "arity": 3,
+      "patterns": 540,
+      "questions": 2,
+      "single": 2
+    },
+    {
+      "arity": 4,
+      "patterns": 1560,
+      "questions": 2,
+      "single": 3
+    },
+    {
+      "arity": 5,
+      "patterns": 1800,
+      "questions": 3,
+      "single": 4
+    },
+    {
+      "arity": 6,
+      "patterns": 720,
+      "questions": 3,
+      "single": 5
+    }
+  ],
+  "qwen": {
+    "q4": {
+      "ask": {
+        "messages": 432,
+        "correct": 144,
+        "input_tokens": 72816,
+        "output_tokens": 432,
+        "elapsed_ms": 165849.7,
+        "perfect_dialogues": 0,
+        "first_correct": 0,
+        "histogram": {
+          "0": 432
+        },
+        "inferences": 432
+      },
+      "compact": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 26160,
+        "output_tokens": 864,
+        "elapsed_ms": 221247.0,
+        "digits": 227,
+        "pairs": 0,
+        "changes": 11,
+        "combined": 0,
+        "inferences": 144,
+        "copied_example": 144
+      },
+      "expanded": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 25872,
+        "output_tokens": 864,
+        "elapsed_ms": 167318.2,
+        "digits": 223,
+        "pairs": 0,
+        "changes": 1,
+        "combined": 0,
+        "inferences": 144,
+        "copied_example": 141
+      },
+      "route": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 17232,
+        "output_tokens": 864,
+        "elapsed_ms": 197756.6,
+        "digits": 223,
+        "pairs": 0,
+        "changes": 0,
+        "combined": 0,
+        "inferences": 144,
+        "copied_example": 144
+      },
+      "blind": {
+        "messages": 144,
+        "correct": 2,
+        "input_tokens": 9888,
+        "output_tokens": 864,
+        "elapsed_ms": 169429.2,
+        "digits": 262,
+        "pairs": 0,
+        "changes": 9,
+        "combined": 0,
+        "inferences": 144
+      }
+    },
+    "q8": {
+      "ask": {
+        "messages": 432,
+        "correct": 144,
+        "input_tokens": 72816,
+        "output_tokens": 432,
+        "elapsed_ms": 30197.0,
+        "perfect_dialogues": 0,
+        "first_correct": 0,
+        "histogram": {
+          "0": 432
+        },
+        "inferences": 96
+      },
+      "compact": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 26160,
+        "output_tokens": 864,
+        "elapsed_ms": 84685.8,
+        "digits": 223,
+        "pairs": 0,
+        "changes": 0,
+        "combined": 0,
+        "inferences": 138,
+        "copied_example": 144
+      },
+      "expanded": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 25872,
+        "output_tokens": 864,
+        "elapsed_ms": 100763.2,
+        "digits": 223,
+        "pairs": 0,
+        "changes": 0,
+        "combined": 0,
+        "inferences": 138,
+        "copied_example": 144
+      },
+      "route": {
+        "messages": 144,
+        "correct": 0,
+        "input_tokens": 17232,
+        "output_tokens": 864,
+        "elapsed_ms": 74619.4,
+        "digits": 223,
+        "pairs": 0,
+        "changes": 0,
+        "combined": 0,
+        "inferences": 138,
+        "copied_example": 144
+      },
+      "blind": {
+        "messages": 144,
+        "correct": 3,
+        "input_tokens": 9888,
+        "output_tokens": 864,
+        "elapsed_ms": 33942.1,
+        "digits": 284,
+        "pairs": 0,
+        "changes": 0,
+        "combined": 0,
+        "inferences": 57
+      }
+    }
+  }
+}

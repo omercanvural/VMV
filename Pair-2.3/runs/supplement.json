@@ -1,0 +1,88 @@
+{
+  "raw": {
+    "n": 108,
+    "correct": 88,
+    "episodes": 36,
+    "perfect": 18,
+    "input_tokens": 14208,
+    "outputs": {
+      "7": 38,
+      "0": 54,
+      "8": 14,
+      "9": 2
+    }
+  },
+  "short": {
+    "n": 108,
+    "correct": 30,
+    "episodes": 36,
+    "perfect": 0,
+    "input_tokens": 10284,
+    "outputs": {
+      "7": 102,
+      "8": 6
+    }
+  },
+  "copy": {
+    "n": 36,
+    "correct": 36,
+    "input_tokens": 1116,
+    "output_tokens": 216
+  },
+  "nodemo": {
+    "n": 36,
+    "correct": 2,
+    "input_tokens": 2724,
+    "output_tokens": 216
+  },
+  "online": {
+    "episodes": 108,
+    "outcomes": {
+      "complete": 55,
+      "early": 47,
+      "invalid": 6
+    },
+    "complete_pairs": 12,
+    "by_size": {
+      "2": [
+        24,
+        24
+      ],
+      "3": [
+        11,
+        24
+      ],
+      "4": [
+        16,
+        36
+      ],
+      "5": [
+        0,
+        12
+      ],
+      "6": [
+        4,
+        12
+      ]
+    },
+    "turns": 157,
+    "input_tokens": 34658,
+    "output_tokens": 265
+  },
+  "switch": {
+    "shared": 318,
+    "changed": 232,
+    "missed": 74,
+    "attempts": 677376,
+    "stale": 383239,
+    "check_one": 587180,
+    "check_all": 677376,
+    "one_cost": 790,
+    "all_cost": 1008
+  },
+  "packed": {
+    "rules": 72,
+    "session": 128,
+    "cold": 10752
+  }
+}

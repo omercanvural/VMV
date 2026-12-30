@@ -107,3 +107,10 @@ The historical commits import the saved releases in version order. They are a re
 - [Results and limits](Pair-2.2/RESULTS.md) and [offline lab](Pair-2.2/Pair-2.2.html)
 - [Reproduction guide](Pair-2.2/README.md), [complete measurements](Pair-2.2/runs) and [verification](Pair-2.2/verify.py)
 - [21-action reader provenance](Pair-2.2/small/manifest.json) and [full reader and speaker provenance](Pair-2.2/frozen/manifest.json)
+
+## 2.3 · Grammar questions and direct Qwen3 tests
+
+- [Evaluation plan](Pair-2.3/PLAN.md) and [protocol](Pair-2.3/PROTOCOL.md)
+- [Results and limitations](Pair-2.3/RESULTS.md) and [offline lab](Pair-2.3/Pair-2.3.html)
+- [Reproduction guide](Pair-2.3/README.md), [historical trials](Pair-2.3/runs/readers.csv) and [speaker changes](Pair-2.3/runs/switch.csv)
+- [Q4 trials](Pair-2.3/runs/q4), [Q8 trials](Pair-2.3/runs/q8) and [online Qwen dialogue](Pair-2.3/interactive.py)

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>VMV 2.3 · Asking about grammar</title>
+<style>
+:root{font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#182e32;background:#f1f5f2;--green:#00614e;--line:#cedbd5;--muted:#496367;--aqua:#94f3ce;--dark:#12373b;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}main,header,footer{width:min(1090px,93%);margin:auto}
+header,.row,.space,.exchange{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.space,header,.exchange{justify-content:space-between}
+header{padding:18px 0;border-bottom:1px solid var(--line)}header b{font-size:23px;letter-spacing:-1px}
+small,.note,header span,footer,summary{color:var(--muted);font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.8vw,58px);line-height:1.1;letter-spacing:-.055em;font-weight:690}
+h2{font-size:21px;letter-spacing:-.03em}h3{font-size:17px;letter-spacing:-.02em}
+.intro{padding:26px 0 20px}.intro p{margin-top:10px;max-width:770px;font-size:17px;color:var(--muted)}
+button,select{border:1px solid #b8ccc3;border-radius:10px;background:#fff;font:600 15px system-ui;color:inherit;padding:9px 13px;cursor:pointer;min-height:41px}
+button:hover,select:hover{border-color:var(--green)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #dc8134;outline-offset:3px}
+button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.grid,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0 20px}
+.panel,.metric,details{padding:22px;border:1px solid var(--line);border-radius:17px;background:white;min-width:0}
+label{font-size:14px;font-weight:550}select{margin-left:5px}nav{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
+header span,td,.code,code,b.tile,pre,.mono,.metric b,#index,#qid,#sent{font-family:var(--mono);font-variant-numeric:tabular-nums}
+#index,#qid{min-width:83px;text-align:center;font-size:14px}
+.sub{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:710;color:var(--muted)}
+#message,#qprompt{font-size:24px;display:block;overflow-wrap:anywhere;margin:6px 0 12px}
+.block{background:#eff4ef;border-radius:12px;padding:12px 14px;margin-top:12px}code,.code{font-size:18px}
+#ask{background:var(--green);color:white;margin-top:12px;font:600 18px var(--mono);width:100%}
+#ask:hover{background:#004c40}.dark{background:var(--dark);color:#f7fffc;border:0}
+.dark small,.dark .note,.dark .sub{color:#bdd2ce}.dark button{background:transparent;color:white;border:1px solid #609291;font-size:13px}
+#sent{margin:14px 0;color:var(--aqua);font-size:14px}
+.six{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.flow{display:grid;grid-template-columns:22px 18px 22px 24px 1fr;align-items:center;margin-top:9px;color:#c9ded9;font-family:var(--mono);font-size:17px}
+.flow>b{color:var(--aqua);font-size:21px}
+.tile{display:block;text-align:center;border-radius:8px;font-size:17px;line-height:40px;color:#233e44;background:#e8eceb}
+#words{gap:6px;margin:12px 0;display:flex;flex-wrap:wrap}#words b{padding:0 10px;min-width:46px}
+#route{margin:10px 0 14px}.flow .tile{line-height:32px;background:#274e53;color:#fff}
+.c0{background:#a2efce}.c1{background:#ffda9e}.c2{background:#bdcaff}.c3{background:#fdc2ca}.c4{background:#cfeb98}.c5{background:#b1e7f9}
+.divider{border-top:1px solid #426469;margin:16px 0}.dark .pass{color:var(--aqua)}.pass{color:#00614e}.fail{color:#963626}
+#result{font-size:26px}.code{padding:14px 0;color:var(--green);overflow-wrap:anywhere}
+.panel .space{padding:5px 0}#chats .block{padding:9px 14px}#chats{margin-bottom:12px}#intro,#qdecision{margin:15px 0;color:var(--muted)}
+.metrics{grid-template-columns:repeat(3,1fr);margin:12px 0}.metric{padding:17px 19px}.metric b{font-size:24px;display:block;margin:5px 0;color:var(--green)}
+details{padding:14px 18px;margin:12px 0}summary{cursor:pointer;font-weight:680}details p{margin-top:10px;font-size:15px}
+footer{padding:12px 0 28px}pre{margin-bottom:0;white-space:pre-wrap;font-size:14px;line-height:1.65}
+@media(max-width:865px){.grid,.metrics{grid-template-columns:1fr}.panel{padding:18px}.intro{padding-top:18px}.space.controls{justify-content:flex-start}.controls>div{gap:6px}select{padding:8px}}
+@media(max-width:525px){.panel{padding:14px}.row,.space{gap:7px}header{padding:11px 0}header span{font-size:12px}label{display:flex;flex-direction:column;gap:4px}select{margin:0}button{font-size:14px;padding:9px 11px}.block{padding:10px}.intro p{font-size:15px}.grid{gap:10px}.six{gap:3px}.tile{font-size:14px}.flow{grid-template-columns:18px 16px 18px 20px 1fr}#sent,pre{font-size:12px}#words b{min-width:34px;padding:0 7px}#message{font-size:19px}.sub{letter-spacing:.04em}}
+</style></head><body>
+<header><div class="row"><b>VMV</b><span>2.3 / PAIR</span></div><span>PRIVATE · OFFLINE LAB</span></header>
+<main><section class="intro"><h1>Which word goes where?</h1><p>The old reader knows what the words do. Ask the newer speaker which positions they control, then run the command again.</p></section>
+<nav class="space"><div class="row"><button id="vmv" aria-pressed="true">Frozen readers</button><button id="qwen" aria-pressed="false">Qwen trials</button></div>
+<small>Six positions · Four digit values · Two tokens per exchange</small></nav>
+<section id="historical">
+<div class="space controls">
+<div class="row"><label>Lineage<select id="line"></select></label><label>Jump to<select id="jump"><option value="0">Form 1</option><option value="1">Form 2</option><option value="2">Form 3</option><option value="3">Form 4</option><option value="4">Form 5</option><option value="5">Form 6</option><option value="6">Form 7</option><option value="7">Form 8</option><option value="8">Form 9</option></select></label></div>
+<div class="row"><button id="stable">Original</button><button id="shifted">Shift grammar</button></div>
+<div class="row"><button id="prev" aria-label="Previous command">←</button><span id="index"></span><button id="next" aria-label="Next command">→</button></div></div>
+<p id="intro"></p>
+<div class="grid">
+<section class="panel"><div class="sub">Incoming command · 2.1</div><b class="code" id="message"></b>
+<div class="space"><h3>Words in order</h3><span><small>Start </small><code id="initial"></code></span></div>
+<div id="words"></div>
+<small id="cost"></small>
+<div class="block">
+<div class="space"><span id="before"></span><code id="raw"></code></div>
+<div class="space" id="mappedRow">Words clarified <code id="mapped"></code></div>
+<div class="space"><b>Target</b><code id="target"></code></div>
+</div>
+<details><summary>Word exchanges and starting state</summary><p>Each word transforms a digit in the six-digit start shown above. L and R ask about inputs 0–1 and 2–3. Each answer packs two outputs into one character.</p><pre id="binding"></pre></details>
+</section>
+<section class="panel dark" aria-live="polite">
+<div class="space"><h2>Ask about grammar</h2><button id="again">Reset</button></div><div id="sent"></div>
+<div id="log"></div><button id="ask"></button>
+<div class="divider"></div><div class="sub">Which word controls each position?</div><div id="route" class="six"></div>
+<div class="space"><h3>Reader output</h3><code id="result"></code></div><p id="details" class="note"></p>
+</section></div>
+<section class="metrics">
+<div class="metric"><h3>2.0 readers</h3><b>41.96% → 100%</b><p class="note">All 96,768 historical executions passed after the routine clarified both words and grammar.</p></div>
+<div class="metric"><h3>Grammar only</h3><b>2.00 exchanges</b><p class="note">Average per command from scratch. Remembering the nine rules costs 18 exchanges for a whole lineage.</p></div>
+<div class="metric"><h3>Silent shift</h3><b>2.90% → 100%</b><p class="note">Moving every output by one position broke cached rules. Asking again restored exact execution.</p></div>
+</section>
+<details><summary>How the live experiment works</summary><p>Assign the words indices 0, 1, 2 and so on. Questions 7, 8 and 9 test the ones, twos and fours bits. The frozen speaker runs substitute words with known outputs to identify the matching positions. Each reply encodes six bits as one character. Colors match the operands above. An ending marker can select a grammar without being an operand.</p><p>The reader assembles a six-word command in its own order and runs its frozen network. The browser uses the actual historical weights for eight 2.0 readers and eight 2.1 speakers. A programmed routine handles the exchange. Each of the 6,048 commands shows the first of 16 starting states.</p></details></section>
+<section id="llm" hidden>
+<div class="space controls"><div class="row"><label>Qwen3 0.6B<select id="precision"></select></label>
+<label>Evidence<select id="format"><option value="compact">Compact answers</option><option value="expanded">Expanded bits</option><option value="route">Explicit route</option><option value="blind">No answer</option></select></label></div>
+<div class="row"><button id="qprev" aria-label="Previous pair">←</button><span id="qid"></span><button id="qnext" aria-label="Next pair">→</button></div></div>
+<p id="qdecision"></p><h2 id="qsummary"></h2>
+<div class="block"><div class="sub">Same input values for both commands</div><b id="qprompt" class="mono"></b>
+<p class="note">Only the grammar changes. Every correct digit must change too. Compare Qwen’s recorded outputs with the two targets.</p></div>
+<div class="grid" id="twins"></div>
+<div class="panel" id="follow"><div class="space"><h2>Qwen’s own questions</h2><span class="sub">Recorded follow-up · Q4_K_M</span></div>
+<p class="note">In a separate test, Qwen saw raw examples without English. It had to decide when to ask and when to stop. A programmed routine executed complete replies.</p>
+<div id="chats"></div><p class="note">Qwen completed 55 of 108 conversations. It stopped early 47 times and sent 6 invalid requests. The stop digit is 0.</p></div>
+<details><summary>What Qwen saw</summary><p>Qwen received an English instruction, operand values and one form of routing evidence. In the three informed conditions it also saw two worked examples. For the blind control it had no route or examples. It generated six digits under a format constraint. Each pair contains one historical rule and a second rule that advances every selected operand by one.</p><p>These are saved local model calls. The Qwen weights are separate from this page. The two-token budget covers VMV messages, while the Qwen prompts cost additional tokens.</p></details>
+</section>
+</main><footer>VMV 2.3 · Eight lineages · Private research archive</footer>
+<script>const db=/*DATA*/;
+/*SCRIPT*/</script></body></html>

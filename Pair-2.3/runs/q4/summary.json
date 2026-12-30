@@ -1,0 +1,58 @@
+{
+  "ask": {
+    "messages": 432,
+    "correct": 144,
+    "input_tokens": 72816,
+    "output_tokens": 432,
+    "elapsed_ms": 165849.7,
+    "perfect_dialogues": 0,
+    "first_correct": 0,
+    "histogram": {
+      "0": 432
+    }
+  },
+  "compact": {
+    "messages": 144,
+    "correct": 0,
+    "input_tokens": 26160,
+    "output_tokens": 864,
+    "elapsed_ms": 221247.0,
+    "digits": 227,
+    "pairs": 0,
+    "changes": 11,
+    "combined": 0
+  },
+  "expanded": {
+    "messages": 144,
+    "correct": 0,
+    "input_tokens": 25872,
+    "output_tokens": 864,
+    "elapsed_ms": 167318.2,
+    "digits": 223,
+    "pairs": 0,
+    "changes": 1,
+    "combined": 0
+  },
+  "route": {
+    "messages": 144,
+    "correct": 0,
+    "input_tokens": 17232,
+    "output_tokens": 864,
+    "elapsed_ms": 197756.6,
+    "digits": 223,
+    "pairs": 0,
+    "changes": 0,
+    "combined": 0
+  },
+  "blind": {
+    "messages": 144,
+    "correct": 2,
+    "input_tokens": 9888,
+    "output_tokens": 864,
+    "elapsed_ms": 169429.2,
+    "digits": 262,
+    "pairs": 0,
+    "changes": 9,
+    "combined": 0
+  }
+}
