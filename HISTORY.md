@@ -53,3 +53,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-28 · [Pair-1.3.html](history/1.3/Pair-1.3.html)
 - 2026-12-28 · [Pair-1.3.zip](history/1.3/Pair-1.3.zip)
 
+## 1.4 · VMV and 256 rules
+
+- 2026-12-28 · [Pair-1.4.html](history/1.4/Pair-1.4.html)
+- 2026-12-28 · [Pair-1.4.zip](history/1.4/Pair-1.4.zip)
+
