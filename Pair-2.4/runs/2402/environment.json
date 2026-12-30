@@ -1,0 +1,7 @@
+{
+  "torch": "2.9.1+cpu",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "wall_s": 113.7091,
+  "parameters": 19897
+}

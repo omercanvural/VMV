@@ -1,0 +1,5 @@
+# Exploratory follow-up after the primary evaluation
+
+Keep all nine checkpoints unchanged. For each standard model, score the 108 cases from the archived 2.3 Qwen online experiment on two separate criteria. First test whether the reader requests every valid reply exactly once and stops, in any order. Then measure exact execution by the learner itself. Qwen used a programmed executor on this subset.
+
+The model trained at width six. Test all possible routes using every operand at widths 2, 3, 4 and 5, with 32 draws per route from the withheld 48 word meanings. The channel represents a shorter answer as an integer in the same alphabet, with leading zeros implicit. Expose only the rightmost w of the six position channels for w outputs. All input state vectors and all decisions use the actual width. Keep the maximum of six operand slots. This is a change to framing, without training or an additional decoder. Do not claim support for longer commands. Report all widths and seeds without model selection.

@@ -1,0 +1,127 @@
+{
+  "paired": {
+    "autonomous": {
+      "correct": 104,
+      "pairs": 48,
+      "digits": 737
+    },
+    "supplied": {
+      "correct": 136,
+      "pairs": 64,
+      "digits": 855
+    },
+    "blind": {
+      "correct": 0,
+      "pairs": 0,
+      "digits": 363
+    },
+    "swapped": {
+      "correct": 0,
+      "pairs": 0,
+      "digits": 9
+    },
+    "programmed": {
+      "correct": 144,
+      "pairs": 72,
+      "digits": 864
+    },
+    "exchanges": 192,
+    "invalid": 0,
+    "full_questions": 112
+  },
+  "tests": [
+    {
+      "mode": "grammar",
+      "style": "mixed",
+      "n": 8192,
+      "correct": 4994,
+      "digits": 38912,
+      "invalid": 0,
+      "requests": 6746,
+      "hist": {
+        "0": 4245,
+        "1": 1170,
+        "2": 2755,
+        "3": 22
+      },
+      "unused": 0,
+      "no_question": 1397,
+      "supplied": 7838,
+      "blind": 1444,
+      "baseline": 18025
+    },
+    {
+      "mode": "grammar",
+      "style": "constant",
+      "n": 8192,
+      "correct": 8192,
+      "digits": 49152,
+      "invalid": 0,
+      "requests": 0,
+      "hist": {
+        "0": 8192
+      },
+      "unused": 0,
+      "no_question": 8192,
+      "supplied": 8192,
+      "blind": 8192,
+      "baseline": 18025
+    },
+    {
+      "mode": "grammar",
+      "style": "contrast",
+      "n": 8192,
+      "correct": 4436,
+      "digits": 37339,
+      "invalid": 0,
+      "requests": 8186,
+      "hist": {
+        "0": 3286,
+        "1": 1627,
+        "2": 3278,
+        "3": 1
+      },
+      "unused": 0,
+      "no_question": 38,
+      "supplied": 7684,
+      "blind": 193,
+      "baseline": 18020
+    },
+    {
+      "mode": "word",
+      "style": "mixed",
+      "n": 8192,
+      "correct": 8192,
+      "digits": 49152,
+      "invalid": 0,
+      "requests": 11441,
+      "hist": {
+        "1": 4943,
+        "2": 3249
+      },
+      "unused": 0,
+      "no_question": 0,
+      "supplied": 8192,
+      "blind": 943,
+      "baseline": 16384
+    },
+    {
+      "mode": "word",
+      "style": "constant",
+      "n": 8192,
+      "correct": 8192,
+      "digits": 49152,
+      "invalid": 0,
+      "requests": 8192,
+      "hist": {
+        "1": 8192
+      },
+      "unused": 0,
+      "no_question": 0,
+      "supplied": 8192,
+      "blind": 2214,
+      "baseline": 16384
+    }
+  ],
+  "cpu_s": 6.68454610900001
+}

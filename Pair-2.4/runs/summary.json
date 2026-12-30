@@ -1,0 +1,279 @@
+{
+  "q4": {
+    "correct": 0,
+    "pairs": 0,
+    "logical_tokens": 27024
+  },
+  "q8": {
+    "correct": 0,
+    "pairs": 0,
+    "logical_tokens": 27024
+  },
+  "base": {
+    "paired": {
+      "correct": 384,
+      "pairs": 168,
+      "digits": 2504,
+      "requests": 864,
+      "complete": 432,
+      "invalid": 0,
+      "supplied": 384,
+      "blind": 0,
+      "swapped": 0
+    },
+    "latest": {
+      "n": 290304,
+      "correct": 279916,
+      "digits": 1730570,
+      "invalid": 0,
+      "words": 1064448,
+      "words_correct": 1064448,
+      "word_turns": 2112363,
+      "grammar_turns": 579864,
+      "total": 2692227,
+      "baseline": 2709504,
+      "unused_lower": 17677,
+      "exact16": 17307
+    }
+  },
+  "free": {
+    "paired": {
+      "correct": 384,
+      "pairs": 168,
+      "digits": 2504,
+      "requests": 864,
+      "complete": 432,
+      "invalid": 0,
+      "supplied": 384,
+      "blind": 0,
+      "swapped": 0
+    },
+    "latest": {
+      "n": 290304,
+      "correct": 279916,
+      "digits": 1730570,
+      "invalid": 0,
+      "words": 1064448,
+      "words_correct": 1064448,
+      "word_turns": 2115073,
+      "grammar_turns": 580198,
+      "total": 2695271,
+      "baseline": 2709504,
+      "unused_lower": 20720,
+      "exact16": 17307
+    }
+  },
+  "high": {
+    "paired": {
+      "correct": 288,
+      "pairs": 120,
+      "digits": 2130,
+      "requests": 573,
+      "complete": 333,
+      "invalid": 0,
+      "supplied": 384,
+      "blind": 0,
+      "swapped": 0
+    },
+    "latest": {
+      "n": 290304,
+      "correct": 214734,
+      "digits": 1520013,
+      "invalid": 0,
+      "words": 1064448,
+      "words_correct": 1064448,
+      "word_turns": 2094969,
+      "grammar_turns": 383328,
+      "total": 2478297,
+      "baseline": 2709504,
+      "unused_lower": 0,
+      "exact16": 12484
+    }
+  },
+  "generations": [
+    {
+      "n": 290304,
+      "correct": 279212,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 277198,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 277371,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 277440,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 276424,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 276401,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    },
+    {
+      "n": 290304,
+      "correct": 279916,
+      "total": 2692227,
+      "baseline": 2709504,
+      "invalid": 0
+    }
+  ],
+  "all": {
+    "n": 2032128,
+    "correct": 1943962,
+    "digits": 12078799,
+    "invalid": 0,
+    "words": 7451136,
+    "words_correct": 7451136,
+    "word_turns": 14786541,
+    "grammar_turns": 4059048,
+    "total": 18845589,
+    "baseline": 18966528,
+    "unused_lower": 123739,
+    "exact16": 120140
+  },
+  "training": [
+    {
+      "seed": 2401,
+      "params": 19897,
+      "production_cpu": 44.245400000000004,
+      "curves": {
+        "acquire_word": {
+          "first95": 19200,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 8.7491
+        },
+        "acquire_grammar": {
+          "first95": 38400,
+          "last": 0.951171875,
+          "examples": 230400,
+          "cpu_s": 9.6711
+        },
+        "questions_word": {
+          "first95": 9600,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 12.316
+        },
+        "questions_grammar": {
+          "first95": null,
+          "last": 0.94287109375,
+          "examples": 230400,
+          "cpu_s": 13.5092
+        }
+      }
+    },
+    {
+      "seed": 2402,
+      "params": 19897,
+      "production_cpu": 47.5526,
+      "curves": {
+        "acquire_word": {
+          "first95": 19200,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 9.2352
+        },
+        "acquire_grammar": {
+          "first95": 76800,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 12.0363
+        },
+        "questions_word": {
+          "first95": 4800,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 12.4395
+        },
+        "questions_grammar": {
+          "first95": 9600,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 13.8416
+        }
+      }
+    },
+    {
+      "seed": 2403,
+      "params": 19897,
+      "production_cpu": 43.4646,
+      "curves": {
+        "acquire_word": {
+          "first95": 19200,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 7.9155
+        },
+        "acquire_grammar": {
+          "first95": 76800,
+          "last": 0.9951171875,
+          "examples": 230400,
+          "cpu_s": 9.9582
+        },
+        "questions_word": {
+          "first95": 9600,
+          "last": 1.0,
+          "examples": 230400,
+          "cpu_s": 11.9386
+        },
+        "questions_grammar": {
+          "first95": 9600,
+          "last": 0.99267578125,
+          "examples": 230400,
+          "cpu_s": 13.6523
+        }
+      }
+    }
+  ],
+  "split": {
+    "train": {
+      "2": 47,
+      "3": 424,
+      "4": 1225,
+      "5": 1436,
+      "6": 568,
+      "word": 192
+    },
+    "dev": {
+      "2": 5,
+      "3": 53,
+      "4": 153,
+      "5": 179,
+      "6": 71,
+      "word": 16
+    },
+    "test": {
+      "2": 6,
+      "3": 53,
+      "4": 153,
+      "5": 179,
+      "6": 71,
+      "word": 48
+    }
+  }
+}

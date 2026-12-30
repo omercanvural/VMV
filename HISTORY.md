@@ -114,3 +114,10 @@ The historical commits import the saved releases in version order. They are a re
 - [Results and limitations](Pair-2.3/RESULTS.md) and [offline lab](Pair-2.3/Pair-2.3.html)
 - [Reproduction guide](Pair-2.3/README.md), [historical trials](Pair-2.3/runs/readers.csv) and [speaker changes](Pair-2.3/runs/switch.csv)
 - [Q4 trials](Pair-2.3/runs/q4), [Q8 trials](Pair-2.3/runs/q8) and [online Qwen dialogue](Pair-2.3/interactive.py)
+
+## 2.4 · Learning to ask in VMV
+
+- [Experimental plan](Pair-2.4/PLAN.md) and [exploratory extension](Pair-2.4/EXTENSION.md)
+- [Results and limitations](Pair-2.4/RESULTS.md) and [offline lab](Pair-2.4/Pair-2.4.html)
+- [Reproduction guide](Pair-2.4/README.md), [model](Pair-2.4/learner.py) and [training runs](Pair-2.4/runs)
+- [Paired replies](Pair-2.4/runs/paired.csv), [historical scores](Pair-2.4/runs/generations.csv), [matched Qwen dialogues](Pair-2.4/runs/online.csv) and [shorter commands](Pair-2.4/runs/length.csv)
