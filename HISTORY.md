@@ -64,3 +64,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-28 · [Pair-1.5.zip](history/1.5/Pair-1.5.zip)
 - 2026-12-28 · [VMV-1.5-subagent-trial.zip](history/1.5/VMV-1.5-subagent-trial.zip)
 
+## 1.6 · Direct training and cost comparisons
+
+- 2026-12-29 · [Pair-1.6.html](history/1.6/Pair-1.6.html)
+- 2026-12-29 · [Pair-1.6.zip](history/1.6/Pair-1.6.zip)
+
