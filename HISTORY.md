@@ -48,3 +48,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-28 · [Pair-1.2.html](history/1.2/Pair-1.2.html)
 - 2026-12-28 · [Pair-1.2.zip](history/1.2/Pair-1.2.zip)
 
+## 1.3 · Small transformers trained from scratch
+
+- 2026-12-28 · [Pair-1.3.html](history/1.3/Pair-1.3.html)
+- 2026-12-28 · [Pair-1.3.zip](history/1.3/Pair-1.3.zip)
+
