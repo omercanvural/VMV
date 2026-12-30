@@ -1,0 +1,531 @@
+{
+  "seed": 21005020,
+  "training": {
+    "hit": 3888,
+    "curve": [
+      [
+        432,
+        19,
+        0.0012522830000030183,
+        0.007290245000003637
+      ],
+      [
+        864,
+        119,
+        0.0026619900000035557,
+        0.014452879000003804
+      ],
+      [
+        1296,
+        225,
+        0.0038479340000030504,
+        0.02157597599999761
+      ],
+      [
+        1728,
+        295,
+        0.005139606000007291,
+        0.02852144800000289
+      ],
+      [
+        2160,
+        369,
+        0.006168978000005154,
+        0.03555606300000491
+      ],
+      [
+        2592,
+        404,
+        0.007613916000011045,
+        0.04507438299999933
+      ],
+      [
+        3024,
+        421,
+        0.008735895000015148,
+        0.05217266500000406
+      ],
+      [
+        3456,
+        423,
+        0.010105374000016099,
+        0.058999732000003746
+      ],
+      [
+        3888,
+        429,
+        0.011205921000012609,
+        0.06622513200000668
+      ],
+      [
+        4320,
+        429,
+        0.012575670000014583,
+        0.07342084600000831
+      ],
+      [
+        4752,
+        231,
+        0.01377294300001708,
+        0.0806617890000112
+      ],
+      [
+        5184,
+        345,
+        0.014993108000012967,
+        0.08739994400000839
+      ],
+      [
+        5616,
+        407,
+        0.016173234000014247,
+        0.0948687030000066
+      ],
+      [
+        6048,
+        430,
+        0.017482002000015484,
+        0.10213821600001438
+      ],
+      [
+        6480,
+        431,
+        0.018855736000013223,
+        0.10958422400001666
+      ],
+      [
+        6912,
+        431,
+        0.020236750000012904,
+        0.11709651000001386
+      ],
+      [
+        7344,
+        431,
+        0.021407633000006143,
+        0.12425875400001019
+      ],
+      [
+        7776,
+        431,
+        0.023332677000002633,
+        0.1311589690000119
+      ],
+      [
+        8208,
+        432,
+        0.02460814500000197,
+        0.1382690350000111
+      ]
+    ]
+  },
+  "choice": 0,
+  "candidates": [
+    {
+      "name": "inherit",
+      "dev": [
+        414,
+        414,
+        420,
+        432
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 0,
+        "orders": 0,
+        "endings": 0
+      },
+      "probes": [
+        3888,
+        3888,
+        3456
+      ],
+      "loss": 0.6730555555555555
+    },
+    {
+      "name": "rare",
+      "dev": [
+        406,
+        406,
+        412,
+        424
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 2,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        404,
+        404,
+        410,
+        419
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 4,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        401,
+        400,
+        407,
+        419
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 6,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        409,
+        409,
+        415,
+        427
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 2,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        404,
+        404,
+        410,
+        421
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 4,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        402,
+        402,
+        408,
+        420
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 6,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        408,
+        408,
+        414,
+        426
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 2,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "rare",
+      "dev": [
+        396,
+        396,
+        402,
+        414
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 4,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "lexicon",
+      "dev": [
+        393,
+        393,
+        399,
+        411
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 8,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        241,
+        241,
+        244,
+        249
+      ],
+      "eligible": false,
+      "tokens": 3.701388888888889,
+      "delta": {
+        "words": 16,
+        "orders": 1,
+        "endings": 2
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        231,
+        231,
+        232,
+        235
+      ],
+      "eligible": false,
+      "tokens": 3.7268518518518516,
+      "delta": {
+        "words": 24,
+        "orders": 2,
+        "endings": 0
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        193,
+        193,
+        196,
+        205
+      ],
+      "eligible": false,
+      "tokens": 3.7430555555555554,
+      "delta": {
+        "words": 32,
+        "orders": 2,
+        "endings": 2
+      }
+    },
+    {
+      "name": "lexicon",
+      "dev": [
+        324,
+        324,
+        329,
+        339
+      ],
+      "eligible": false,
+      "tokens": 3.75,
+      "delta": {
+        "words": 8,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        234,
+        234,
+        237,
+        241
+      ],
+      "eligible": false,
+      "tokens": 3.7175925925925926,
+      "delta": {
+        "words": 16,
+        "orders": 2,
+        "endings": 2
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        238,
+        238,
+        243,
+        250
+      ],
+      "eligible": false,
+      "tokens": 3.7337962962962963,
+      "delta": {
+        "words": 24,
+        "orders": 2,
+        "endings": 0
+      }
+    },
+    {
+      "name": "lexicon+syntax",
+      "dev": [
+        264,
+        264,
+        269,
+        273
+      ],
+      "eligible": false,
+      "tokens": 3.675925925925926,
+      "delta": {
+        "words": 32,
+        "orders": 1,
+        "endings": 2
+      }
+    },
+    {
+      "name": "frequency",
+      "dev": [
+        297,
+        297,
+        302,
+        311
+      ],
+      "eligible": false,
+      "tokens": 3.634259259259259,
+      "delta": {
+        "words": 6,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        129,
+        129,
+        131,
+        135
+      ],
+      "eligible": false,
+      "tokens": 3.6319444444444446,
+      "delta": {
+        "words": 8,
+        "orders": 3,
+        "endings": 2
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        269,
+        269,
+        273,
+        282
+      ],
+      "eligible": false,
+      "tokens": 3.6296296296296298,
+      "delta": {
+        "words": 4,
+        "orders": 1,
+        "endings": 0
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        188,
+        188,
+        191,
+        195
+      ],
+      "eligible": false,
+      "tokens": 3.6550925925925926,
+      "delta": {
+        "words": 5,
+        "orders": 2,
+        "endings": 2
+      }
+    },
+    {
+      "name": "frequency",
+      "dev": [
+        266,
+        266,
+        272,
+        282
+      ],
+      "eligible": false,
+      "tokens": 3.6203703703703702,
+      "delta": {
+        "words": 7,
+        "orders": 0,
+        "endings": 0
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        236,
+        236,
+        240,
+        248
+      ],
+      "eligible": false,
+      "tokens": 3.622685185185185,
+      "delta": {
+        "words": 4,
+        "orders": 1,
+        "endings": 2
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        252,
+        252,
+        257,
+        263
+      ],
+      "eligible": false,
+      "tokens": 3.662037037037037,
+      "delta": {
+        "words": 5,
+        "orders": 2,
+        "endings": 0
+      }
+    },
+    {
+      "name": "frequency+syntax",
+      "dev": [
+        116,
+        116,
+        117,
+        122
+      ],
+      "eligible": false,
+      "tokens": 3.5856481481481484,
+      "delta": {
+        "words": 8,
+        "orders": 3,
+        "endings": 2
+      }
+    }
+  ]
+}

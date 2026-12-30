@@ -5,7 +5,12 @@ node_modules/
 .env*
 *.bundle
 /history/1.8/Pair-1.8.zip
+/Pair-*/*.npz
+/Pair-*/**/*.npz
+/Pair-*/**/*.gz
+/Pair-*/**/*.pt
 /history/1.7/Pair-1.7.zip
 /history/1.7/vmv-benchmark-1.7-draft.zip
 /history/1.8/Pair-1.8.zip.part1
 /history/1.8/Pair-1.8.zip.part2
+/Pair-2.1/measurements.zip

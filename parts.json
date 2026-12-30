@@ -26,5 +26,12 @@
       "history/1.8/Pair-1.8.zip.part2.002"
     ],
     "sha256": "490c834a1dbe68d96dcc929c6ef5c1de34ccfc9e88e8b8a717d0479644b71482"
+  },
+  "Pair-2.1/measurements.zip": {
+    "parts": [
+      "Pair-2.1/measurements.zip.001",
+      "Pair-2.1/measurements.zip.002"
+    ],
+    "sha256": "04233e675dbdd59c671835070b55b77387fe9bdd0526ad44cc36b6b06aa62b2d"
   }
 }

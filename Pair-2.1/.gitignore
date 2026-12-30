@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env*
+/repeat/
+/newcomer.npz
+.DS_Store
+
+/small.npz
+/native.npz

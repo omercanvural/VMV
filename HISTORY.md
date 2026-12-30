@@ -94,3 +94,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-29 · [Pair-2.0.zip](history/2.0/Pair-2.0.zip)
 - 2026-12-29 · [VMV-2.0-results.md](history/2.0/VMV-2.0-results.md)
 
+## 2.1 · Small core and evolving vocabulary
+
+- [Experimental plan](Pair-2.1/PLAN.md) and [language reference](Pair-2.1/PROTOCOL.md)
+- [Report](Pair-2.1/RESULTS.md) and [interactive lab](Pair-2.1/Pair-2.1.html)
+- [Source and reproducibility guide](Pair-2.1/README.md) and [complete measurements](Pair-2.1/runs)
+- [Checkpoints imported from 2.0](Pair-2.1/past) and [current file checksums](CURRENT-SHA256SUMS)
