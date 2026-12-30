@@ -28,3 +28,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-27 · [Pair-0.5-benchmark.zip](history/0.5/Pair-0.5-benchmark.zip)
 - 2026-12-27 · [Pair-0.5.html](history/0.5/Pair-0.5.html)
 
+## 0.7 · Three-field status messages
+
+- 2026-12-28 · [Pair-0.7-benchmark.zip](history/0.7/Pair-0.7-benchmark.zip)
+- 2026-12-28 · [Pair-0.7.html](history/0.7/Pair-0.7.html)
+
