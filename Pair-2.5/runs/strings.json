@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 2401,
+    "words": 256,
+    "word_flip": 16,
+    "changed": 4670,
+    "legacy": 4250,
+    "legacy_changed": 4238,
+    "roots": 4682,
+    "roots_changed": 4670,
+    "reverse": 12,
+    "reverse_changed": 0
+  },
+  {
+    "seed": 2402,
+    "words": 256,
+    "word_flip": 16,
+    "changed": 4670,
+    "legacy": 4679,
+    "legacy_changed": 4667,
+    "roots": 4682,
+    "roots_changed": 4670,
+    "reverse": 12,
+    "reverse_changed": 0
+  },
+  {
+    "seed": 2403,
+    "words": 256,
+    "word_flip": 16,
+    "changed": 4670,
+    "legacy": 4618,
+    "legacy_changed": 4606,
+    "roots": 4682,
+    "roots_changed": 4670,
+    "reverse": 12,
+    "reverse_changed": 0
+  }
+]

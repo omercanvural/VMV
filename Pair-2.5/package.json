@@ -1,0 +1,8 @@
+{
+  "name": "vmv-roots",
+  "version": "2.5.0",
+  "private": true,
+  "dependencies": {
+    "js-tiktoken": "1.0.21"
+  }
+}

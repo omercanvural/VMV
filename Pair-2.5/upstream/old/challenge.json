@@ -1,0 +1,114 @@
+{
+  "unseen": [
+    "k",
+    "s",
+    "y"
+  ],
+  "seeds": {
+    "2401": {
+      "joint": {
+        "n": 14784,
+        "correct": 13573,
+        "all_replies_seen": 14720,
+        "seen_correct": 13570,
+        "unfamiliar": 64,
+        "unfamiliar_correct": 3,
+        "requests": 172029,
+        "baseline": 172032,
+        "invalid": 2,
+        "words_correct": 67328,
+        "words": 67328
+      },
+      "paired": {
+        "seen": 136,
+        "seen_correct": 118,
+        "missing": 8,
+        "missing_correct": 0
+      },
+      "benchmark": {
+        "agent": {
+          "cpu_us_median": 1645.028,
+          "cpu_us_p90": 3795.733
+        },
+        "supplied": {
+          "cpu_us_median": 180.739,
+          "cpu_us_p90": 432.778
+        },
+        "programmed": {
+          "cpu_us_median": 15.303,
+          "cpu_us_p90": 24.316
+        }
+      }
+    },
+    "2402": {
+      "joint": {
+        "n": 14784,
+        "correct": 14722,
+        "all_replies_seen": 14720,
+        "seen_correct": 14720,
+        "unfamiliar": 64,
+        "unfamiliar_correct": 2,
+        "requests": 171051,
+        "baseline": 172032,
+        "invalid": 0,
+        "words_correct": 67328,
+        "words": 67328
+      },
+      "paired": {
+        "seen": 136,
+        "seen_correct": 136,
+        "missing": 8,
+        "missing_correct": 0
+      },
+      "benchmark": {
+        "agent": {
+          "cpu_us_median": 2024.106,
+          "cpu_us_p90": 4871.261
+        },
+        "supplied": {
+          "cpu_us_median": 205.22,
+          "cpu_us_p90": 600.226
+        },
+        "programmed": {
+          "cpu_us_median": 15.694,
+          "cpu_us_p90": 28.724
+        }
+      }
+    },
+    "2403": {
+      "joint": {
+        "n": 14784,
+        "correct": 14678,
+        "all_replies_seen": 14720,
+        "seen_correct": 14670,
+        "unfamiliar": 64,
+        "unfamiliar_correct": 8,
+        "requests": 170029,
+        "baseline": 172032,
+        "invalid": 0,
+        "words_correct": 67328,
+        "words": 67328
+      },
+      "paired": {
+        "seen": 136,
+        "seen_correct": 130,
+        "missing": 8,
+        "missing_correct": 0
+      },
+      "benchmark": {
+        "agent": {
+          "cpu_us_median": 1219.899,
+          "cpu_us_p90": 2645.219
+        },
+        "supplied": {
+          "cpu_us_median": 149.277,
+          "cpu_us_p90": 222.801
+        },
+        "programmed": {
+          "cpu_us_median": 15.212,
+          "cpu_us_p90": 16.149
+        }
+      }
+    }
+  }
+}

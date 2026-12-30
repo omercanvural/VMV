@@ -1,0 +1,4 @@
+line,generation,method,n,correct,invalid,all_grammar,cold,cold_ok,words,words_ok,word_queries,grammar_queries,exchanges,question_tokens
+,,original,14784,14678,0,14678,64,8,67328,67328,132656,37373,170029,340058
+,,split,14784,14784,0,14784,64,64,67328,67328,132656,37375,170031,340062
+,,named,14784,14784,0,14784,64,64,67328,67328,0,37375,37375,74750

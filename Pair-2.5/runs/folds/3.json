@@ -1,0 +1,22 @@
+[
+  {
+    "fold": 3,
+    "seed": 2503,
+    "kind": "old",
+    "train": 2542,
+    "held": 1158,
+    "novel_masks": 8,
+    "correct": 42,
+    "positions": 4060
+  },
+  {
+    "fold": 3,
+    "seed": 2503,
+    "kind": "new",
+    "train": 2542,
+    "held": 1158,
+    "novel_masks": 8,
+    "correct": 1158,
+    "positions": 6948
+  }
+]

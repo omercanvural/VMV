@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "torch": "2.9.1+cpu",
+  "parameters": 19384,
+  "wall_s": 62.11741602699999,
+  "word_weights_identical": true
+}

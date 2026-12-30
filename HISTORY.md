@@ -121,3 +121,10 @@ The historical commits import the saved releases in version order. They are a re
 - [Results and limitations](Pair-2.4/RESULTS.md) and [offline lab](Pair-2.4/Pair-2.4.html)
 - [Reproduction guide](Pair-2.4/README.md), [model](Pair-2.4/learner.py) and [training runs](Pair-2.4/runs)
 - [Paired replies](Pair-2.4/runs/paired.csv), [historical scores](Pair-2.4/runs/generations.csv), [matched Qwen dialogues](Pair-2.4/runs/online.csv) and [shorter commands](Pair-2.4/runs/length.csv)
+
+## 2.5 · Two-letter words and grammar replies
+
+- [Plan](Pair-2.5/PLAN.md), [population experiment](Pair-2.5/EVOLUTION.md) and [results](Pair-2.5/RESULTS.md)
+- [Offline laboratory](Pair-2.5/Pair-2.5.html) and [reproduction guide](Pair-2.5/README.md)
+- [Matched folds](Pair-2.5/runs/folds.csv), [token counts](Pair-2.5/data25/tokens.json), [summary](Pair-2.5/runs/summary.json) and [verification](Pair-2.5/verify.py)
+- Public release under [MITNC-1.0](LICENSE). Some GitHub archives are split into numbered parts. Run `python restore.py` from the root of the GitHub checkout before opening split archives or running the models.

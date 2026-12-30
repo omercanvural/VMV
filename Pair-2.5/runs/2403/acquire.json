@@ -1,0 +1,130 @@
+[
+  {
+    "mode": "grammar",
+    "step": 1,
+    "examples": 192,
+    "digit": 0.0918782576918602,
+    "exact": 0.0,
+    "cpu_seconds": 0.0978
+  },
+  {
+    "mode": "grammar",
+    "step": 25,
+    "examples": 4800,
+    "digit": 0.6228840947151184,
+    "exact": 0.18798828125,
+    "cpu_seconds": 0.2999
+  },
+  {
+    "mode": "grammar",
+    "step": 50,
+    "examples": 9600,
+    "digit": 0.6946614384651184,
+    "exact": 0.24267578125,
+    "cpu_seconds": 0.5221
+  },
+  {
+    "mode": "grammar",
+    "step": 100,
+    "examples": 19200,
+    "digit": 0.8540852665901184,
+    "exact": 0.4111328125,
+    "cpu_seconds": 0.9879
+  },
+  {
+    "mode": "grammar",
+    "step": 200,
+    "examples": 38400,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 1.819
+  },
+  {
+    "mode": "grammar",
+    "step": 400,
+    "examples": 76800,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 4.4812
+  },
+  {
+    "mode": "grammar",
+    "step": 800,
+    "examples": 153600,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 7.8758
+  },
+  {
+    "mode": "grammar",
+    "step": 1200,
+    "examples": 230400,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 12.3909
+  },
+  {
+    "mode": "word",
+    "step": 1,
+    "examples": 192,
+    "digit": 0.3336588442325592,
+    "exact": 0.15185546875,
+    "cpu_seconds": 0.0169
+  },
+  {
+    "mode": "word",
+    "step": 25,
+    "examples": 4800,
+    "digit": 0.6319172978401184,
+    "exact": 0.375,
+    "cpu_seconds": 0.245
+  },
+  {
+    "mode": "word",
+    "step": 50,
+    "examples": 9600,
+    "digit": 0.85986328125,
+    "exact": 0.72216796875,
+    "cpu_seconds": 0.5947
+  },
+  {
+    "mode": "word",
+    "step": 100,
+    "examples": 19200,
+    "digit": 0.9827473759651184,
+    "exact": 0.9619140625,
+    "cpu_seconds": 0.9929
+  },
+  {
+    "mode": "word",
+    "step": 200,
+    "examples": 38400,
+    "digit": 0.9827473759651184,
+    "exact": 0.9619140625,
+    "cpu_seconds": 1.9736
+  },
+  {
+    "mode": "word",
+    "step": 400,
+    "examples": 76800,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 3.1154
+  },
+  {
+    "mode": "word",
+    "step": 800,
+    "examples": 153600,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 6.0929
+  },
+  {
+    "mode": "word",
+    "step": 1200,
+    "examples": 230400,
+    "digit": 1.0,
+    "exact": 1.0,
+    "cpu_seconds": 9.7277
+  }
+]

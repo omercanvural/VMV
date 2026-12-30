@@ -1,0 +1,166 @@
+{
+  "seed": 2402,
+  "penalty": 0.04,
+  "train": [
+    {
+      "step": 1,
+      "mode": "grammar",
+      "examples": 192,
+      "exact": 0.13037109375,
+      "exchanges": 0.3955078125,
+      "invalid": 400,
+      "reward": 0.11455078423023224,
+      "cpu_seconds": 0.0671
+    },
+    {
+      "step": 25,
+      "mode": "grammar",
+      "examples": 4800,
+      "exact": 0.62548828125,
+      "exchanges": 1.693359375,
+      "invalid": 0,
+      "reward": 0.5577539205551147,
+      "cpu_seconds": 0.4003
+    },
+    {
+      "step": 50,
+      "mode": "grammar",
+      "examples": 9600,
+      "exact": 1.0,
+      "exchanges": 2.19970703125,
+      "invalid": 0,
+      "reward": 0.9120118021965027,
+      "cpu_seconds": 0.8085
+    },
+    {
+      "step": 100,
+      "mode": "grammar",
+      "examples": 19200,
+      "exact": 0.9990234375,
+      "exchanges": 2.11328125,
+      "invalid": 0,
+      "reward": 0.914492130279541,
+      "cpu_seconds": 1.5282
+    },
+    {
+      "step": 200,
+      "mode": "grammar",
+      "examples": 38400,
+      "exact": 1.0,
+      "exchanges": 2.19482421875,
+      "invalid": 0,
+      "reward": 0.9122070670127869,
+      "cpu_seconds": 3.0098
+    },
+    {
+      "step": 400,
+      "mode": "grammar",
+      "examples": 76800,
+      "exact": 1.0,
+      "exchanges": 1.9091796875,
+      "invalid": 0,
+      "reward": 0.9236328601837158,
+      "cpu_seconds": 4.7887
+    },
+    {
+      "step": 800,
+      "mode": "grammar",
+      "examples": 153600,
+      "exact": 1.0,
+      "exchanges": 2.0078125,
+      "invalid": 0,
+      "reward": 0.9196875691413879,
+      "cpu_seconds": 12.003
+    },
+    {
+      "step": 1200,
+      "mode": "grammar",
+      "examples": 230400,
+      "exact": 1.0,
+      "exchanges": 1.89111328125,
+      "invalid": 0,
+      "reward": 0.9243554472923279,
+      "cpu_seconds": 20.8575
+    },
+    {
+      "step": 1,
+      "mode": "word",
+      "examples": 192,
+      "exact": 0.13525390625,
+      "exchanges": 0.0,
+      "invalid": 0,
+      "reward": 0.13525390625,
+      "cpu_seconds": 0.0368
+    },
+    {
+      "step": 25,
+      "mode": "word",
+      "examples": 4800,
+      "exact": 1.0,
+      "exchanges": 2.0,
+      "invalid": 0,
+      "reward": 0.9200000166893005,
+      "cpu_seconds": 0.2746
+    },
+    {
+      "step": 50,
+      "mode": "word",
+      "examples": 9600,
+      "exact": 1.0,
+      "exchanges": 2.0,
+      "invalid": 0,
+      "reward": 0.9200000166893005,
+      "cpu_seconds": 0.434
+    },
+    {
+      "step": 100,
+      "mode": "word",
+      "examples": 19200,
+      "exact": 1.0,
+      "exchanges": 1.998046875,
+      "invalid": 0,
+      "reward": 0.9200781583786011,
+      "cpu_seconds": 1.2759
+    },
+    {
+      "step": 200,
+      "mode": "word",
+      "examples": 38400,
+      "exact": 1.0,
+      "exchanges": 2.0,
+      "invalid": 0,
+      "reward": 0.9200000166893005,
+      "cpu_seconds": 2.6138
+    },
+    {
+      "step": 400,
+      "mode": "word",
+      "examples": 76800,
+      "exact": 1.0,
+      "exchanges": 1.685546875,
+      "invalid": 0,
+      "reward": 0.9325780868530273,
+      "cpu_seconds": 5.6837
+    },
+    {
+      "step": 800,
+      "mode": "word",
+      "examples": 153600,
+      "exact": 1.0,
+      "exchanges": 1.39208984375,
+      "invalid": 0,
+      "reward": 0.9443163871765137,
+      "cpu_seconds": 10.5002
+    },
+    {
+      "step": 1200,
+      "mode": "word",
+      "examples": 230400,
+      "exact": 1.0,
+      "exchanges": 1.72216796875,
+      "invalid": 0,
+      "reward": 0.9311133027076721,
+      "cpu_seconds": 15.2164
+    }
+  ]
+}
