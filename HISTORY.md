@@ -7,3 +7,8 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-27 · [Pair-0.1.md](history/0.1/Pair-0.1.md)
 - 2026-12-27 · [pair.py](history/0.1/pair.py)
 
+## 0.2 · Alternate spellings and token experiments
+
+- 2026-12-27 · [Pair-0.2.md](history/0.2/Pair-0.2.md)
+- 2026-12-27 · [pair02.py](history/0.2/pair02.py)
+
