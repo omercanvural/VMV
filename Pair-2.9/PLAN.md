@@ -1,0 +1,17 @@
+# VMV 2.9 · Self-verification before transmission
+
+Plan fixed before the first draft. Use the VMV 2.8 rule grammar, model-selected spelling and six-field compact JSON. No training, replacement notation, filtering by success or choice of the better draft by the experimenter.
+
+## Design
+
+- Generate 100 novel rules with seed 2929 under the 2.8 sampling procedure, excluding earlier handoff targets, practice rules and the worked example. Take five consecutive batches of 20. Both GPT-6.3 Astra and GPT-6.2 Sol teach every batch to the other in each format. Use fresh teacher and learner sessions for each batch, direction and format. Use the default reasoning settings.
+- Give each teacher 12 examples per rule. Record the literal first answer. Return to the same session with a uniform request to verify every rule against every example. Allow one response of OK or a list of numbered replacements. Supply no oracle, counterexamples, test triples, partner responses or information about errors. Freeze the result even if it makes the lesson worse. Only the revised lesson goes to the other model.
+- Give each new learner the format directions, literal post-review lesson and eight new triples per rule. The primary endpoint is the learner's first answer. In a separate secondary condition, ask the same learner to check its answers against the received lesson once with identical correction mechanics. This cannot change the transmitted rule. The two conditions share drafts and are not independent.
+- Use the text of a single assigned file to deliver each first prompt without retyping. Allow a single literal read, no scoring or computational tools, and no access to other study material. Review messages are direct text. Archive experimental input, unedited replies and patches. Reject malformed lines in scoring. If a patch is ambiguous, log it and withhold the affected rule rather than repairing it by hand. No retries.
+
+## Endpoints
+
+- Require all eight held-out answers per transfer. Record all 200 transfers per format even when unanswered. Strict success requires 200/200 VMV transfers and fewer total visible tokens than JSON on both o200k_base and the Qwen3-0.6B tokenizer. Charge the one-time VMV 2.8 design cost of 1,872 and 2,192 respectively once to this workload. Also show the cost with the convention already shared. Report the secondary condition separately, including its extra cost.
+- Score both teacher versions over all 64 contexts. Report rescues, damage to correct drafts, unresolved errors, accuracy by direction and batch, paired outcomes and faithful application of the transmitted message. Initial learner responses were never obtained for unsent drafts. Do not infer their counterfactual performance.
+- Count the delivered task, teacher draft, verification request, patch, learner task including the revised lesson, and learner reply, each once. Also count the optional learner verification request and response separately. Break out file delivery scaffolding common to both endpoints. These are incremental visible message costs. Report a sensitivity calculation that also recharges prior visible conversation on review. No hidden reasoning, billing or speed claim.
+- Only ten matched batch pairs reuse 100 distinct tasks. Avoid treating repeated directions, digit positions or multiple reviews of the same response as independent trials. No grammar changes after scoring.

@@ -14,9 +14,11 @@ jobs:
             Pair-2.6
             Pair-2.7
             Pair-2.8
+            Pair-2.9
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python Pair-2.6/checks.py
       - run: python Pair-2.7/verify.py
       - run: python Pair-2.8/verify.py --deep
+      - run: python Pair-2.9/verify.py --deep
