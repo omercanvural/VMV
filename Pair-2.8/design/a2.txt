@@ -1,0 +1,9 @@
+["X","Z","Y","1302","X","2301"]
+["Y","Z","X","0213","Y","3210"]
+["X","Y","X","3021","Z","1032"]
+["X","Z","X","2130","Z","3102"]
+ABTpFu gives p[T] if A=B, else u[F]. X,Y,Z are digits 0–3. Index from 0. Example XYZ2031X1320.
+YZY3120X1032
+XYZ1203Y0312
+XZY0231Z2013
+XYX3210X1320

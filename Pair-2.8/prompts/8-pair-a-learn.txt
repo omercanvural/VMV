@@ -1,0 +1,21 @@
+No tools or external help. Apply each rule to the corresponding line of XYZ triples. Inputs X,Y,Z are digits 0–3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Format example for X=Y, then Z via 2031, else X via 1320.
+ABTpFu gives p[T] if A=B, else u[F]. X,Y,Z are digits 0–3. Index from 0. Example XYZ2031X1320.
+Return only one string of eight result digits per line in order, no spaces, numbering or fences.
+Rules
+XYZ2013Y3120
+YZY1203Y1230
+XYZ1032Y2031
+YZY1320Y3210
+XZX2130X0132
+YZX3120Z0231
+XZY0231X2301
+XYX2103Y3201
+Inputs
+210 322 111 330 333 203 112 132
+331 103 321 200 000 311 003 022
+331 223 323 013 100 211 330 003
+320 022 011 310 211 103 133 123
+023 212 333 131 320 000 011 022
+211 312 212 203 230 122 300 022
+312 100 313 130 131 010 031 202
+331 113 110 021 003 322 120 102

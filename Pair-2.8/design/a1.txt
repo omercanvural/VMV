@@ -1,0 +1,5 @@
+ABTppppFuuuu = [A,B,T,p,F,u]. If A=B use p[T], else u[F], indexed 0–3. XYZ2031X1320 = ["X","Y","Z","2031","X","1320"]
+XZY1302X2301
+YZX0213Y3210
+XYX3021Z1032
+XZX2130Z3102

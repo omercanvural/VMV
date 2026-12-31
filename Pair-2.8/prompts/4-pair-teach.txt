@@ -1,0 +1,7 @@
+No tools or external help. Infer one rule per line from examples XYZr where r is the result. Inputs X,Y,Z are digits 0–3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Format example for X=Y, then Z via 2031, else X via 1320.
+ABTpFu gives p[T] if A=B, else u[F]. X,Y,Z are digits 0–3. Index from 0. Example XYZ2031X1320.
+Return only the rules, one per line in order, no numbering or fences.
+2302 3101 2321 1322 2013 3111 1210 1101 0210 0003 2122 0033
+1223 0332 3233 2111 0000 0121 1322 1312 0101 3033 2020 3323
+0002 3110 1312 3200 0312 3231 1012 3300 1300 2111 0123 1333
+1010 0030 2021 2311 0220 1032 1132 3303 3323 3003 0203 3032

@@ -1,44 +1,48 @@
 # VMV · Can models teach each other more efficiently?
 
-**Hypothesis.** A shared, compact notation could let models transfer new rules without retraining, using fewer tokens per correct result than familiar formats.
+**Hypothesis.** A compact convention could let models transfer new rules without retraining, using fewer tokens per correct result than familiar formats.
 
-**Current verdict.** Compact JSON won our first two-model pilot. VMV had the shortest messages, but lost accuracy. Programmed VMV agents achieved perfect transfer on a constrained task. Their learned tables could be replaced with ordinary arithmetic with identical results.
+**VMV 2.8.** Two models independently chose the same spelling. It saved tokens during use. Compact JSON still cost less per correct transfer when we included the design exchange.
 
-[Read the 2.7 study](Pair-2.7/RESULTS.md) · [Inspect each handoff offline](Pair-2.7/Pair-2.7.html) · [Reproduce the results](Pair-2.7/README.md) · [Research history](HISTORY.md)
+[Read the 2.8 results](Pair-2.8/RESULTS.md) · [Explore the handoffs offline](Pair-2.8/Pair-2.8.html) · [Reproduce the study](Pair-2.8/README.md) · [Research history](HISTORY.md)
+
+## A rule in twelve characters
+
+GPT-6.3 Astra and GPT-6.2 Sol turned the JSON rule `["X","Y","Z","2031","X","1320"]` into `XYZ2031X1320`. The first two letters compare X and Y. When equal, use Z to index 2031. Otherwise use X to index 1320. Input 112 gives 3. Both formats describe the same fixed rule family.
 
 ## What we measured
 
-GPT-6.3 Astra and GPT-6.2 Sol traded roles. A teacher inferred 12 rules from examples. A learner received the teacher's answer and applied each rule to eight unseen inputs. An exact handoff required all eight answers. There were no corrections or weight updates. Each format used both directions.
+Each model taught the other 24 fresh rules in batches of 4, 8 and 12. Teachers saw examples. Learners received the actual lesson and eight unseen inputs per rule. A transfer succeeded only if every answer was correct.
 
-| Format | Exact handoffs | Visible o200k tokens | Correct rules per 1,000 tokens |
-|---|---:|---:|---:|
-| Compact JSON | **24/24** | 2,522 | **9.52** |
-| Python | 23/24 | 2,622 | 8.77 |
-| Terse English | 23/24 | 2,624 | 8.77 |
-| VMV | 21/24 | **2,408** | 8.72 |
+| Metric | VMV 2.8 | Compact JSON |
+|---|---:|---:|
+| Exact handoffs | 45/48 | 44/48 |
+| Visible o200k tokens during use | 5,028 | 5,466 |
+| Initial design exchange | 1,872 | 0 |
+| Tokens per correct handoff, including design | 153.33 | 124.23 |
 
-The counts include both experimental prompts and both final replies. We could not measure hidden reasoning or billed usage. The [results](Pair-2.7/RESULTS.md) also show a second tokenizer, one extra status message outside the English handoff and each failure. There were only 12 distinct tasks, with one batch per direction and format. A larger test on new tasks is needed to establish whether the ranking holds.
+One extra success in six matched batch pairs is weak evidence. The same tasks appeared in both directions. The [report](Pair-2.8/RESULTS.md) separates teacher and learner failures, compares two tokenizers and tests alternative JSON layouts. Raw [prompts](Pair-2.8/prompts) and [replies](Pair-2.8/replies) are available.
 
 ## What remains open
 
-Can models benefit from VMV after the initial teaching cost is spread across many exchanges? We have no evidence yet of faster general reasoning, independent grammar discovery or better judgment. The [symbolic experiment](Pair-2.7/PLAN.md) demonstrated what an explicit search procedure can do with shared operations. It also showed that a single unexpected answer can invalidate a lesson inferred from examples.
+Can repeated use pay for developing the notation? At the measured rates VMV would become cheaper per success after four repetitions of this 48-transfer workload. We ran it once. The models were given a grammar and worked examples. The study does not establish independent grammar discovery, better judgment or faster general reasoning. Token counts exclude hidden reasoning and platform instructions.
 
 ## Try the small checkout
 
-Download [Pair-2.7.html](Pair-2.7/Pair-2.7.html) and open it locally, or use a sparse clone to avoid downloading the historical archives. The quick checks use Python 3.12 and the standard library.
+Download [Pair-2.8.html](Pair-2.8/Pair-2.8.html) and open it locally, or use a sparse clone to avoid downloading the historical archives. The quick checks use Python 3.12 and the standard library.
 
 ```sh
 git clone --filter=blob:none --depth 1 --sparse https://github.com/omercanvural/VMV.git
 cd VMV
-git sparse-checkout set Pair-2.6 Pair-2.7
-python Pair-2.6/checks.py
-python Pair-2.7/verify.py
+git sparse-checkout set Pair-2.8
+python Pair-2.8/verify.py --deep
 ```
 
 For a full clone, run `python restore.py` once from the repository root. This restores historical archives and binary data and checks the original file hashes. Earlier releases include their original documentation.
 
 ## Earlier experiments
 
+- [VMV 2.7](Pair-2.7/RESULTS.md) compared model-to-model handoffs in four formats. JSON won the first pilot. Programmed agents reproduced all symbolic results with ordinary arithmetic.
 - [VMV 2.6](Pair-2.6/RESULTS.md) tested conditional expressions, exact uncertainty and long-range memory in a symbolic interpreter.
 - [VMV 2.5](Pair-2.5/RESULTS.md) introduced reusable two-letter replies and tested eight generations of speaker selection.
 - [VMV 2.4](Pair-2.4/RESULTS.md) trained small transformers to choose their own questions.
@@ -63,7 +67,7 @@ sha256sum -c SHA256SUMS
 sha256sum -c CURRENT-SHA256SUMS
 ```
 
-Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.7 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
+Each check reports the affected paths. Historical ZIPs contain the original code and data, including earlier checkpoints where they were saved. Versions 2.1 through 2.8 include the experiment sources. The historical labs and notes reflect the project status when recorded. The archive’s Git commits are dated at import. Original file save dates appear in the history index.
 
 ## License
 

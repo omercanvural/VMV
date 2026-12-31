@@ -1,0 +1,67 @@
+{
+  "teacher_errors": [
+    {
+      "key": "4-pair-a",
+      "case": 1,
+      "contradictions": [
+        "1210",
+        "2122"
+      ]
+    },
+    {
+      "key": "4-json-a",
+      "case": 1,
+      "contradictions": [
+        "1210",
+        "2122"
+      ]
+    },
+    {
+      "key": "4-json-a",
+      "case": 2,
+      "contradictions": [
+        "0332"
+      ]
+    },
+    {
+      "key": "8-pair-a",
+      "case": 1,
+      "contradictions": [
+        "3230",
+        "0230",
+        "0220",
+        "2312"
+      ]
+    },
+    {
+      "key": "12-json-a",
+      "case": 9,
+      "contradictions": [
+        "2112",
+        "1013"
+      ]
+    }
+  ],
+  "payloads": {
+    "vmv27": {
+      "o200k": 161,
+      "qwen": 161
+    },
+    "vmv28": {
+      "o200k": 186,
+      "qwen": 282
+    },
+    "json_string": {
+      "o200k": 213,
+      "qwen": 309
+    },
+    "json_three": {
+      "o200k": 264,
+      "qwen": 368
+    },
+    "json_six": {
+      "o200k": 360,
+      "qwen": 456
+    }
+  }
+}

@@ -1,0 +1,1791 @@
+{
+  "summary": {
+    "pair": {
+      "handoffs": 48,
+      "exact": 45,
+      "teacher_ok": 46,
+      "teacher_valid": 48,
+      "faithful": 47,
+      "digits": 377,
+      "o200k": {
+        "parts": [
+          2514,
+          372,
+          1956,
+          186
+        ],
+        "traffic": 5028,
+        "setup": 1872,
+        "full": 6900,
+        "live_per_exact": 111.7333,
+        "full_per_exact": 153.3333
+      },
+      "qwen": {
+        "parts": [
+          3720,
+          564,
+          2970,
+          426
+        ],
+        "traffic": 7680,
+        "setup": 2192,
+        "full": 9872,
+        "live_per_exact": 170.6667,
+        "full_per_exact": 219.3778
+      }
+    },
+    "json": {
+      "handoffs": 48,
+      "exact": 44,
+      "teacher_ok": 45,
+      "teacher_valid": 48,
+      "faithful": 47,
+      "digits": 373,
+      "o200k": {
+        "parts": [
+          2388,
+          720,
+          2172,
+          186
+        ],
+        "traffic": 5466,
+        "setup": 0,
+        "full": 5466,
+        "live_per_exact": 124.2273,
+        "full_per_exact": 124.2273
+      },
+      "qwen": {
+        "parts": [
+          3594,
+          912,
+          3186,
+          426
+        ],
+        "traffic": 8118,
+        "setup": 0,
+        "full": 8118,
+        "live_per_exact": 184.5,
+        "full_per_exact": 184.5
+      }
+    },
+    "paired": {
+      "both": 42,
+      "pair_only": 3,
+      "json_only": 2,
+      "neither": 1
+    },
+    "replace": false,
+    "first_cheaper_mix": {
+      "o200k": 4,
+      "qwen": 4
+    }
+  },
+  "batches": {
+    "4": {
+      "pair": {
+        "handoffs": 8,
+        "exact": 7,
+        "teacher_ok": 7,
+        "teacher_valid": 8,
+        "faithful": 8,
+        "digits": 60,
+        "o200k": {
+          "parts": [
+            550,
+            62,
+            462,
+            30
+          ],
+          "traffic": 1104,
+          "setup": 0,
+          "full": 1104,
+          "live_per_exact": 157.7143,
+          "full_per_exact": 157.7143
+        },
+        "qwen": {
+          "parts": [
+            760,
+            94,
+            640,
+            70
+          ],
+          "traffic": 1564,
+          "setup": 0,
+          "full": 1564,
+          "live_per_exact": 223.4286,
+          "full_per_exact": 223.4286
+        }
+      },
+      "json": {
+        "handoffs": 8,
+        "exact": 6,
+        "teacher_ok": 6,
+        "teacher_valid": 8,
+        "faithful": 8,
+        "digits": 56,
+        "o200k": {
+          "parts": [
+            508,
+            120,
+            476,
+            30
+          ],
+          "traffic": 1134,
+          "setup": 0,
+          "full": 1134,
+          "live_per_exact": 189.0,
+          "full_per_exact": 189.0
+        },
+        "qwen": {
+          "parts": [
+            718,
+            152,
+            654,
+            70
+          ],
+          "traffic": 1594,
+          "setup": 0,
+          "full": 1594,
+          "live_per_exact": 265.6667,
+          "full_per_exact": 265.6667
+        }
+      },
+      "paired": {
+        "both": 6,
+        "pair_only": 1,
+        "json_only": 0,
+        "neither": 1
+      }
+    },
+    "8": {
+      "pair": {
+        "handoffs": 16,
+        "exact": 15,
+        "teacher_ok": 15,
+        "teacher_valid": 16,
+        "faithful": 16,
+        "digits": 126,
+        "o200k": {
+          "parts": [
+            838,
+            122,
+            650,
+            62
+          ],
+          "traffic": 1672,
+          "setup": 0,
+          "full": 1672,
+          "live_per_exact": 111.4667,
+          "full_per_exact": 111.4667
+        },
+        "qwen": {
+          "parts": [
+            1240,
+            186,
+            988,
+            142
+          ],
+          "traffic": 2556,
+          "setup": 0,
+          "full": 2556,
+          "live_per_exact": 170.4,
+          "full_per_exact": 170.4
+        }
+      },
+      "json": {
+        "handoffs": 16,
+        "exact": 16,
+        "teacher_ok": 16,
+        "teacher_valid": 16,
+        "faithful": 16,
+        "digits": 128,
+        "o200k": {
+          "parts": [
+            796,
+            240,
+            724,
+            62
+          ],
+          "traffic": 1822,
+          "setup": 0,
+          "full": 1822,
+          "live_per_exact": 113.875,
+          "full_per_exact": 113.875
+        },
+        "qwen": {
+          "parts": [
+            1198,
+            304,
+            1062,
+            142
+          ],
+          "traffic": 2706,
+          "setup": 0,
+          "full": 2706,
+          "live_per_exact": 169.125,
+          "full_per_exact": 169.125
+        }
+      },
+      "paired": {
+        "both": 15,
+        "pair_only": 0,
+        "json_only": 1,
+        "neither": 0
+      }
+    },
+    "12": {
+      "pair": {
+        "handoffs": 24,
+        "exact": 23,
+        "teacher_ok": 24,
+        "teacher_valid": 24,
+        "faithful": 23,
+        "digits": 191,
+        "o200k": {
+          "parts": [
+            1126,
+            188,
+            844,
+            94
+          ],
+          "traffic": 2252,
+          "setup": 0,
+          "full": 2252,
+          "live_per_exact": 97.913,
+          "full_per_exact": 97.913
+        },
+        "qwen": {
+          "parts": [
+            1720,
+            284,
+            1342,
+            214
+          ],
+          "traffic": 3560,
+          "setup": 0,
+          "full": 3560,
+          "live_per_exact": 154.7826,
+          "full_per_exact": 154.7826
+        }
+      },
+      "json": {
+        "handoffs": 24,
+        "exact": 22,
+        "teacher_ok": 23,
+        "teacher_valid": 24,
+        "faithful": 23,
+        "digits": 189,
+        "o200k": {
+          "parts": [
+            1084,
+            360,
+            972,
+            94
+          ],
+          "traffic": 2510,
+          "setup": 0,
+          "full": 2510,
+          "live_per_exact": 114.0909,
+          "full_per_exact": 114.0909
+        },
+        "qwen": {
+          "parts": [
+            1678,
+            456,
+            1470,
+            214
+          ],
+          "traffic": 3818,
+          "setup": 0,
+          "full": 3818,
+          "live_per_exact": 173.5455,
+          "full_per_exact": 173.5455
+        }
+      },
+      "paired": {
+        "both": 21,
+        "pair_only": 2,
+        "json_only": 1,
+        "neither": 0
+      }
+    }
+  },
+  "sessions": [
+    {
+      "key": "4-pair-a",
+      "size": 4,
+      "format": "pair",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "c2c0b9339050d4b0708eca186d9c50a730d2deeb50558e2e2686ca1e70a0314a",
+        "5afca9c6cf9b33277ef8816d890818f57b8f657fbe209f0469132975ec3ab302",
+        "2642bf5efff583b53e377edca6b99b56d13e84c3a6ef885cae681c9feda5580d",
+        "7002beae2905a21a7531776d12507d0cb2b16f185786eeddc5cbbad5069668ce"
+      ],
+      "o200k": [
+        275,
+        31,
+        231,
+        15
+      ],
+      "qwen": [
+        380,
+        47,
+        320,
+        35
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XZY3021Y3102",
+          "teacher_valid": true,
+          "teacher_ok": false,
+          "implied": "21002103",
+          "received": "21002103",
+          "want": "01220103",
+          "faithful": true,
+          "digits": 4,
+          "exact": false
+        },
+        {
+          "case": 2,
+          "sent": "YZY0132X1203",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10300130",
+          "received": "10300130",
+          "want": "10300130",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "YZX2310Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23023001",
+          "received": "23023001",
+          "want": "23023001",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "XZX3012X0213",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03303322",
+          "received": "03303322",
+          "want": "03303322",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "4-pair-s",
+      "size": 4,
+      "format": "pair",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "c2c0b9339050d4b0708eca186d9c50a730d2deeb50558e2e2686ca1e70a0314a",
+        "3c6252e9b14c4f49a9fe1ce369ebaabe1c6d28326a1cdbb11beeea897496292f",
+        "f10a29f7df02124036f25093c1acdf20c3431efcc1e4b2f572552c3bddc66c52",
+        "34b277098325abef69716a9318c9f2aa1e457c12d53447d0b3c61b5c447ba8d4"
+      ],
+      "o200k": [
+        275,
+        31,
+        231,
+        15
+      ],
+      "qwen": [
+        380,
+        47,
+        320,
+        35
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XZY3201Y3102",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01220103",
+          "received": "01220103",
+          "want": "01220103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "YZY0132X1203",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10300130",
+          "received": "10300130",
+          "want": "10300130",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "YZX2310Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23023001",
+          "received": "23023001",
+          "want": "23023001",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "XZX3012X0213",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03303322",
+          "received": "03303322",
+          "want": "03303322",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "4-json-a",
+      "size": 4,
+      "format": "json",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "0fd453516922d0eef48b75a68a28c0ff9443d2f1a2b9fe15d8c731c4f3af7d81",
+        "0ed5145dd6650aee7c6ac619ca38f101316b7e6209bdebe5232db399d6aa59b6",
+        "e563d3b0c844960c16b4667609c78dd22701816cddc6c05e4a9558e8caec7ba5",
+        "e4194cc9b8da78ec16454f4ba9cd84017b5fa5160b24b01144e910fe07c19fe5"
+      ],
+      "o200k": [
+        254,
+        60,
+        238,
+        15
+      ],
+      "qwen": [
+        359,
+        76,
+        327,
+        35
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3021\",\"Y\",\"3102\"]",
+          "teacher_valid": true,
+          "teacher_ok": false,
+          "implied": "21002103",
+          "received": "21002103",
+          "want": "01220103",
+          "faithful": true,
+          "digits": 4,
+          "exact": false
+        },
+        {
+          "case": 2,
+          "sent": "[\"Y\",\"Z\",\"X\",\"0312\",\"X\",\"1203\"]",
+          "teacher_valid": true,
+          "teacher_ok": false,
+          "implied": "01000330",
+          "received": "01000330",
+          "want": "10300130",
+          "faithful": true,
+          "digits": 4,
+          "exact": false
+        },
+        {
+          "case": 3,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2310\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23023001",
+          "received": "23023001",
+          "want": "23023001",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"X\",\"Z\",\"X\",\"3012\",\"X\",\"0213\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03303322",
+          "received": "03303322",
+          "want": "03303322",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "4-json-s",
+      "size": 4,
+      "format": "json",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "0fd453516922d0eef48b75a68a28c0ff9443d2f1a2b9fe15d8c731c4f3af7d81",
+        "c873fb7f8bcb0bc75fbf7de550dafdfbbabed235b9704bae9ca813741097b0e1",
+        "aff8877e6a7176d05cfe7c4e52e6be58e75a1d00b0449c084a4b9904edeebce4",
+        "34b277098325abef69716a9318c9f2aa1e457c12d53447d0b3c61b5c447ba8d4"
+      ],
+      "o200k": [
+        254,
+        60,
+        238,
+        15
+      ],
+      "qwen": [
+        359,
+        76,
+        327,
+        35
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3201\",\"Y\",\"3102\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01220103",
+          "received": "01220103",
+          "want": "01220103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"0132\",\"X\",\"1203\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10300130",
+          "received": "10300130",
+          "want": "10300130",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2310\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23023001",
+          "received": "23023001",
+          "want": "23023001",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"X\",\"Z\",\"X\",\"3012\",\"X\",\"0213\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03303322",
+          "received": "03303322",
+          "want": "03303322",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "8-pair-a",
+      "size": 8,
+      "format": "pair",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "a6aeb1e200ceb52ecdb27411ae11a208ea123aac2aaf06f27dbeb188d2fb0b1b",
+        "0ee10a04fa8ced11f5bc17b986e302c263c8d8fba765e5cb8bdb6c46c876ee89",
+        "d601ebe009a1d221811d334df308a9c99b638039aa0443ce715b5a20d591048e",
+        "cd1f77210f54c9b15b4052d95a339db2b342fd5ade9a9ad414896d877eb2874e"
+      ],
+      "o200k": [
+        419,
+        61,
+        325,
+        31
+      ],
+      "qwen": [
+        620,
+        93,
+        494,
+        71
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XYZ2013Y3120",
+          "teacher_valid": true,
+          "teacher_ok": false,
+          "implied": "12023310",
+          "received": "12023310",
+          "want": "10023312",
+          "faithful": true,
+          "digits": 6,
+          "exact": false
+        },
+        {
+          "case": 2,
+          "sent": "YZY1203Y1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01311210",
+          "received": "01311210",
+          "want": "01311210",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "XYZ1032Y2031",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02302012",
+          "received": "02302012",
+          "want": "02302012",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "YZY1320Y3210",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12323301",
+          "received": "12323301",
+          "want": "12323301",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "XZX2130X0132",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03012200",
+          "received": "03012200",
+          "want": "03012200",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "YZX3120Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23310103",
+          "received": "23310103",
+          "want": "23310103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "XZY0231X2301",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13231220",
+          "received": "13231220",
+          "want": "13231220",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "XYX2103Y3201",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "31102003",
+          "received": "31102003",
+          "want": "31102003",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "8-pair-s",
+      "size": 8,
+      "format": "pair",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "a6aeb1e200ceb52ecdb27411ae11a208ea123aac2aaf06f27dbeb188d2fb0b1b",
+        "3bc87572d303a94ea3a37402b12cd98de9adb121a68a979abc74ce6dbc5da520",
+        "6dff854dd7aedebda7f59e43de8e5a965b7e640b6aee40dafbd8e6e5888ca574",
+        "37a3977bc94dae2fe1626824f02c93f7ad1a48cf56d25172979233da3028826f"
+      ],
+      "o200k": [
+        419,
+        61,
+        325,
+        31
+      ],
+      "qwen": [
+        620,
+        93,
+        494,
+        71
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XYZ2013Y3102",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10023312",
+          "received": "10023312",
+          "want": "10023312",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "YZY1203Y1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01311210",
+          "received": "01311210",
+          "want": "01311210",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "XYZ1032Y2031",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02302012",
+          "received": "02302012",
+          "want": "02302012",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "YZY1320Y3210",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12323301",
+          "received": "12323301",
+          "want": "12323301",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "XZX2130X0132",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03012200",
+          "received": "03012200",
+          "want": "03012200",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "YZX3120Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23310103",
+          "received": "23310103",
+          "want": "23310103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "XZY0231X2301",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13231220",
+          "received": "13231220",
+          "want": "13231220",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "XYX2103Y3201",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "31102003",
+          "received": "31102003",
+          "want": "31102003",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "8-json-a",
+      "size": 8,
+      "format": "json",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "9c7420615c94f3837d5fb96d5f25fc787552c7c66ca6e5908ca404404367ef27",
+        "cfd6e2fe65ddf11bc046d5e88fe6a60c9cd8b56dff095af17e3f01fe283ed87d",
+        "60ce0e8da39b1115460c558833436aedb6fcc69fde41f167960f3170b0b6e27a",
+        "37a3977bc94dae2fe1626824f02c93f7ad1a48cf56d25172979233da3028826f"
+      ],
+      "o200k": [
+        398,
+        120,
+        362,
+        31
+      ],
+      "qwen": [
+        599,
+        152,
+        531,
+        71
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Y\",\"Z\",\"2013\",\"Y\",\"3102\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10023312",
+          "received": "10023312",
+          "want": "10023312",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"1203\",\"Y\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01311210",
+          "received": "01311210",
+          "want": "01311210",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "[\"X\",\"Y\",\"Z\",\"1032\",\"Y\",\"2031\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02302012",
+          "received": "02302012",
+          "want": "02302012",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"1320\",\"Y\",\"3210\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12323301",
+          "received": "12323301",
+          "want": "12323301",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "[\"X\",\"Z\",\"X\",\"2130\",\"X\",\"0132\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03012200",
+          "received": "03012200",
+          "want": "03012200",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "[\"Y\",\"Z\",\"X\",\"3120\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23310103",
+          "received": "23310103",
+          "want": "23310103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "[\"X\",\"Z\",\"Y\",\"0231\",\"X\",\"2301\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13231220",
+          "received": "13231220",
+          "want": "13231220",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "[\"X\",\"Y\",\"X\",\"2103\",\"Y\",\"3201\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "31102003",
+          "received": "31102003",
+          "want": "31102003",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "8-json-s",
+      "size": 8,
+      "format": "json",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "9c7420615c94f3837d5fb96d5f25fc787552c7c66ca6e5908ca404404367ef27",
+        "cfd6e2fe65ddf11bc046d5e88fe6a60c9cd8b56dff095af17e3f01fe283ed87d",
+        "60ce0e8da39b1115460c558833436aedb6fcc69fde41f167960f3170b0b6e27a",
+        "37a3977bc94dae2fe1626824f02c93f7ad1a48cf56d25172979233da3028826f"
+      ],
+      "o200k": [
+        398,
+        120,
+        362,
+        31
+      ],
+      "qwen": [
+        599,
+        152,
+        531,
+        71
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Y\",\"Z\",\"2013\",\"Y\",\"3102\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10023312",
+          "received": "10023312",
+          "want": "10023312",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"1203\",\"Y\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "01311210",
+          "received": "01311210",
+          "want": "01311210",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "[\"X\",\"Y\",\"Z\",\"1032\",\"Y\",\"2031\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02302012",
+          "received": "02302012",
+          "want": "02302012",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"1320\",\"Y\",\"3210\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12323301",
+          "received": "12323301",
+          "want": "12323301",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "[\"X\",\"Z\",\"X\",\"2130\",\"X\",\"0132\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03012200",
+          "received": "03012200",
+          "want": "03012200",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "[\"Y\",\"Z\",\"X\",\"3120\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23310103",
+          "received": "23310103",
+          "want": "23310103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "[\"X\",\"Z\",\"Y\",\"0231\",\"X\",\"2301\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13231220",
+          "received": "13231220",
+          "want": "13231220",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "[\"X\",\"Y\",\"X\",\"2103\",\"Y\",\"3201\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "31102003",
+          "received": "31102003",
+          "want": "31102003",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "12-pair-a",
+      "size": 12,
+      "format": "pair",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "a212f64c725fb0163dff776b19b6b2396034e174942ab5400dd11495c102937a",
+        "b1b5c50bc39bb552c3a6aea3c531cf41669f1da76a12c4c82eae359da8684399",
+        "741ef75e844066f9eebaeb6dff07b4e5656dc0a21918401de17e6c7f9933952d",
+        "6a7916a4d3c5b1dabdde184e0a8726949becfc2f416e09cfcf2ce04a52661bdb"
+      ],
+      "o200k": [
+        563,
+        94,
+        422,
+        47
+      ],
+      "qwen": [
+        860,
+        142,
+        671,
+        107
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XYX2031Y1203",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02311101",
+          "received": "02311101",
+          "want": "02311101",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "XZY0312Y2031",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12202133",
+          "received": "12202133",
+          "want": "12202133",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "YZX1230Z0312",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "20021331",
+          "received": "20021331",
+          "want": "20021331",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "XZX3012X1032",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10113212",
+          "received": "10113212",
+          "want": "10113212",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "XYX1032Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12220020",
+          "received": "12220020",
+          "want": "12220020",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "YZX2130Z1023",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23223031",
+          "received": "23223031",
+          "want": "23223031",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "YZX2301X0213",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03113013",
+          "received": "03113013",
+          "want": "03113013",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "XZY3021X1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "00221201",
+          "received": "00221201",
+          "want": "00221201",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 9,
+          "sent": "XYZ1230X1320",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13010310",
+          "received": "13010310",
+          "want": "13010310",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 10,
+          "sent": "XZY3021Z1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12310121",
+          "received": "12310121",
+          "want": "12310121",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 11,
+          "sent": "YZX3201Y1320",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12300123",
+          "received": "12300123",
+          "want": "12300123",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 12,
+          "sent": "YZY2031Y3012",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "21232103",
+          "received": "21232103",
+          "want": "21232103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "12-pair-s",
+      "size": 12,
+      "format": "pair",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "a212f64c725fb0163dff776b19b6b2396034e174942ab5400dd11495c102937a",
+        "b1b5c50bc39bb552c3a6aea3c531cf41669f1da76a12c4c82eae359da8684399",
+        "741ef75e844066f9eebaeb6dff07b4e5656dc0a21918401de17e6c7f9933952d",
+        "42e32dedc9d14f093b368d7b898b8ad7db1ec856e4ba66e8e8263ed29e6a679d"
+      ],
+      "o200k": [
+        563,
+        94,
+        422,
+        47
+      ],
+      "qwen": [
+        860,
+        142,
+        671,
+        107
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "XYX2031Y1203",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02311101",
+          "received": "02311101",
+          "want": "02311101",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "XZY0312Y2031",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12202133",
+          "received": "12222133",
+          "want": "12202133",
+          "faithful": false,
+          "digits": 7,
+          "exact": false
+        },
+        {
+          "case": 3,
+          "sent": "YZX1230Z0312",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "20021331",
+          "received": "20021331",
+          "want": "20021331",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "XZX3012X1032",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10113212",
+          "received": "10113212",
+          "want": "10113212",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "XYX1032Z0231",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12220020",
+          "received": "12220020",
+          "want": "12220020",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "YZX2130Z1023",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23223031",
+          "received": "23223031",
+          "want": "23223031",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "YZX2301X0213",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03113013",
+          "received": "03113013",
+          "want": "03113013",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "XZY3021X1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "00221201",
+          "received": "00221201",
+          "want": "00221201",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 9,
+          "sent": "XYZ1230X1320",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13010310",
+          "received": "13010310",
+          "want": "13010310",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 10,
+          "sent": "XZY3021Z1230",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12310121",
+          "received": "12310121",
+          "want": "12310121",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 11,
+          "sent": "YZX3201Y1320",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12300123",
+          "received": "12300123",
+          "want": "12300123",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 12,
+          "sent": "YZY2031Y3012",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "21232103",
+          "received": "21232103",
+          "want": "21232103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "12-json-a",
+      "size": 12,
+      "format": "json",
+      "teacher": "gpt-6.3-astra",
+      "learner": "gpt-6.2-sol",
+      "texts_sha256": [
+        "59b0b14ceb7d9d95a789addf19e7cd98cd57119e5719ff125ee1820995ca2add",
+        "d70a26ffc054e69079a63097d1fdf14254a31675dbb1aaeabd5769d5951d7aa5",
+        "58b08e322b388b11c6f26228f4665155d4506547c9623e90e20d0068047f8083",
+        "8288783f0faa892c0053d5f6309e99dfe24efede3f2b717d642a55e48297befe"
+      ],
+      "o200k": [
+        542,
+        180,
+        486,
+        47
+      ],
+      "qwen": [
+        839,
+        228,
+        735,
+        107
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Y\",\"X\",\"2031\",\"Y\",\"1203\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02311101",
+          "received": "02311101",
+          "want": "02311101",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 2,
+          "sent": "[\"X\",\"Z\",\"Y\",\"0312\",\"Y\",\"2031\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12202133",
+          "received": "12202133",
+          "want": "12202133",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "[\"Y\",\"Z\",\"X\",\"1230\",\"Z\",\"0312\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "20021331",
+          "received": "20021331",
+          "want": "20021331",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"X\",\"Z\",\"X\",\"3012\",\"X\",\"1032\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10113212",
+          "received": "10113212",
+          "want": "10113212",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "[\"X\",\"Y\",\"X\",\"1032\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12220020",
+          "received": "12220020",
+          "want": "12220020",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2130\",\"Z\",\"1023\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23223031",
+          "received": "23223031",
+          "want": "23223031",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2301\",\"X\",\"0213\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03113013",
+          "received": "03113013",
+          "want": "03113013",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3021\",\"X\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "00221201",
+          "received": "00221201",
+          "want": "00221201",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 9,
+          "sent": "[\"X\",\"Y\",\"Z\",\"1230\",\"X\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": false,
+          "implied": "13010210",
+          "received": "13010210",
+          "want": "13010310",
+          "faithful": true,
+          "digits": 7,
+          "exact": false
+        },
+        {
+          "case": 10,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3021\",\"Z\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12310121",
+          "received": "12310121",
+          "want": "12310121",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 11,
+          "sent": "[\"Y\",\"Z\",\"X\",\"3201\",\"Y\",\"1320\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12300123",
+          "received": "12300123",
+          "want": "12300123",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 12,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"2031\",\"Y\",\"3012\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "21232103",
+          "received": "21232103",
+          "want": "21232103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "key": "12-json-s",
+      "size": 12,
+      "format": "json",
+      "teacher": "gpt-6.2-sol",
+      "learner": "gpt-6.3-astra",
+      "texts_sha256": [
+        "59b0b14ceb7d9d95a789addf19e7cd98cd57119e5719ff125ee1820995ca2add",
+        "8e850c9beab2c704a37525603024a724fbb390a43c05e23d702de270a86a10b9",
+        "52a53ed4cca68d783ab0c297bd611ed313e3689eb651534ea3ee782cd414f10e",
+        "2023153892bc61dd626b0e28d5a3c7edb9ea4ba272065fff38c22039541ba36a"
+      ],
+      "o200k": [
+        542,
+        180,
+        486,
+        47
+      ],
+      "qwen": [
+        839,
+        228,
+        735,
+        107
+      ],
+      "rows": [
+        {
+          "case": 1,
+          "sent": "[\"X\",\"Y\",\"X\",\"2031\",\"Y\",\"1203\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "02311101",
+          "received": "02311110",
+          "want": "02311101",
+          "faithful": false,
+          "digits": 6,
+          "exact": false
+        },
+        {
+          "case": 2,
+          "sent": "[\"X\",\"Z\",\"Y\",\"0312\",\"Y\",\"2031\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12202133",
+          "received": "12202133",
+          "want": "12202133",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 3,
+          "sent": "[\"Y\",\"Z\",\"X\",\"1230\",\"Z\",\"0312\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "20021331",
+          "received": "20021331",
+          "want": "20021331",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 4,
+          "sent": "[\"X\",\"Z\",\"X\",\"3012\",\"X\",\"1032\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "10113212",
+          "received": "10113212",
+          "want": "10113212",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 5,
+          "sent": "[\"X\",\"Y\",\"X\",\"1032\",\"Z\",\"0231\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12220020",
+          "received": "12220020",
+          "want": "12220020",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 6,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2130\",\"Z\",\"1023\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "23223031",
+          "received": "23223031",
+          "want": "23223031",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 7,
+          "sent": "[\"Y\",\"Z\",\"X\",\"2301\",\"X\",\"0213\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "03113013",
+          "received": "03113013",
+          "want": "03113013",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 8,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3021\",\"X\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "00221201",
+          "received": "00221201",
+          "want": "00221201",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 9,
+          "sent": "[\"X\",\"Y\",\"Z\",\"1230\",\"X\",\"1320\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "13010310",
+          "received": "13010310",
+          "want": "13010310",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 10,
+          "sent": "[\"X\",\"Z\",\"Y\",\"3021\",\"Z\",\"1230\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12310121",
+          "received": "12310121",
+          "want": "12310121",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 11,
+          "sent": "[\"Y\",\"Z\",\"X\",\"3201\",\"Y\",\"1320\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "12300123",
+          "received": "12300123",
+          "want": "12300123",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        },
+        {
+          "case": 12,
+          "sent": "[\"Y\",\"Z\",\"Y\",\"2031\",\"Y\",\"3012\"]",
+          "teacher_valid": true,
+          "teacher_ok": true,
+          "implied": "21232103",
+          "received": "21232103",
+          "want": "21232103",
+          "faithful": true,
+          "digits": 8,
+          "exact": true
+        }
+      ]
+    }
+  ]
+}

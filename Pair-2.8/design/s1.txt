@@ -1,0 +1,5 @@
+ABTpFu gives p[T] if A=B, else u[F]. X,Y,Z are digits 0–3. Index from 0. Example XYZ2031X1320.
+XZY1302X2301
+YZX0213Y3210
+XYX3021Z1032
+XZX2130Z3102

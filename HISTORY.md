@@ -140,3 +140,9 @@ The historical commits import the saved releases in version order. They are a re
 - 2026-12-30 · [Findings](Pair-2.7/RESULTS.md), [reproduction](Pair-2.7/README.md) and [offline comparison](Pair-2.7/Pair-2.7.html)
 - [Two-model plan](Pair-2.7/handoff/PLAN.md), [prompts](Pair-2.7/handoff/prompts), [responses](Pair-2.7/handoff/responses), [scores](Pair-2.7/handoff/scores.json) and [token counts](Pair-2.7/handoff/tokens.json)
 - [Symbolic experiment](Pair-2.7/PLAN.md), [follow-ups](Pair-2.7/EXTENSION.md), [deeper search](Pair-2.7/DEPTH.md), [raw runs](Pair-2.7/runs) and [arithmetic substitution](Pair-2.7/ablation.py)
+
+## 2.8 · A spelling chosen by the models
+
+- 2026-12-31 · [Results](Pair-2.8/RESULTS.md), [interactive viewer](Pair-2.8/Pair-2.8.html) and [reproduction](Pair-2.8/README.md)
+- [Study plan](Pair-2.8/PLAN.md), [design exchange](Pair-2.8/design), [experimental prompts](Pair-2.8/prompts) and [model replies](Pair-2.8/replies)
+- [Scores](Pair-2.8/scores.json), [token counts](Pair-2.8/tokens.json) and [exploratory checks](Pair-2.8/controls.json)

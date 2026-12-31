@@ -1,0 +1,8 @@
+No tools or outside help. Each JSON rule [A,B,T,P,F,U] means if digit variables A and B are equal use P[T] else U[F]. Variables X,Y,Z range from 0 to 3. P and U are permutations listing outputs in input order. Decode your partner's four rules. Then keep or revise the spelling to minimize total tokens while retaining that grammar. Return only nine lines. First the four decoded compact JSON arrays using double-quoted strings. Next a short standalone guide with a worked spelling for ["X","Y","Z","2031","X","1320"]. Last, encode the four NEW rules, one per line. No numbering or fences.
+Partner
+{message}
+NEW
+["Y","Z","Y","3120","X","1032"]
+["X","Y","Z","1203","Y","0312"]
+["X","Z","Y","0231","Z","2013"]
+["X","Y","X","3210","X","1320"]

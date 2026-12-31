@@ -1,0 +1,2 @@
+No tools or outside help. Each JSON rule [A,B,T,P,F,U] means if digit variables A and B are equal use P[T] else U[F]. Variables X,Y,Z range from 0 to 3. P and U are permutations listing outputs in input order. Decode your partner's four rules. Return only four compact JSON arrays using double-quoted strings, one per line, no numbering or fences.
+{message}

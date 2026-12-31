@@ -1,0 +1,13 @@
+No tools or external help. Apply each rule to the corresponding line of XYZ triples. Inputs X,Y,Z are digits 0–3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Format example for X=Y, then Z via 2031, else X via 1320.
+Compact JSON ["X","Y","Z","2031","X","1320"]
+Return only one string of eight result digits per line in order, no spaces, numbering or fences.
+Rules
+["X","Z","Y","3021","Y","3102"]
+["Y","Z","X","0312","X","1203"]
+["Y","Z","X","2310","Z","0231"]
+["X","Z","X","3012","X","0213"]
+Inputs
+323 013 313 010 222 011 221 301
+011 200 022 230 213 111 330 210
+301 132 120 022 312 300 322 233
+031 321 010 121 000 331 130 323

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VMV 2.8 · The spelling experiment</title>
+<style>
+:root{--ink:#152f32;--muted:#506865;--accent:#0c705f;--blue:#455b98;--line:#d7ded8;--hot:#a34222;--paper:#fffef9}
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1030px;margin:auto;padding:25px 30px 44px}
+header,.row,.brand,.selector,.legend,.words,.topline,.key{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #bfcbc3;padding-bottom:16px}
+.brand{font-size:20px;font-weight:800;letter-spacing:-.04em}.logo{display:flex;gap:3px;transform:skewX(-12deg);align-items:start}
+.logo i{background:var(--accent);height:25px;width:7px}.logo i:nth-child(2){background:#e78a54;height:16px}
+.hero{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;gap:40px;margin:28px 0 24px}
+h1{font:normal clamp(42px,5.1vw,58px)/1.05 Georgia,serif;letter-spacing:-.05em;margin:0 0 14px}
+p{margin:9px 0;color:#425c5a}h2{font-size:20px;letter-spacing:-.035em;margin:0}small,.small,footer{font-size:13px;color:var(--muted)}
+.mono,code,pre{font-family:ui-monospace,monospace;overflow-wrap:anywhere}
+.tag{font:bold 11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.spelling{padding:18px 20px;border-radius:14px;background:var(--ink);color:white}
+.spelling .tag{color:#9ccebe}.spelling p{color:#e0e9e6;font-size:14px;margin:8px 0 0}
+.words{justify-content:flex-start;gap:6px;margin:14px 0}
+.words span{border-radius:6px;padding:5px 8px;background:#316559;color:#fbfffd;font:bold clamp(16px,2vw,21px) ui-monospace,monospace}
+.words span:first-child{background:#475767}.words span:last-child{background:#695039}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metric{padding:0 22px;display:grid;gap:5px}.metric+.metric{border-left:1px solid #c9d3ca}
+.metric strong{font-size:27px;letter-spacing:-.04em}.metric .small{font-size:13px}
+.g{color:var(--accent)}.j{color:var(--blue)}.between{color:#86958f;font-size:18px;font-weight:400}
+.card{margin:20px 0;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:22px 24px}
+button,select,input{font:inherit;color:inherit;cursor:pointer}button,select{border:1px solid #c7d1c9;background:var(--paper);border-radius:7px;padding:8px 12px}
+button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #ec8d57;outline-offset:2px}
+.selector{background:#edf0ea;gap:2px;padding:3px;border-radius:9px;flex-wrap:nowrap}
+.selector button{border:0;background:transparent;font-size:13px;padding:6px 11px}.selector [aria-pressed=true]{background:var(--ink);color:white}
+.calc{display:grid;grid-template-columns:1.32fr 1fr;gap:30px;align-items:center}
+.estimate{background:#f2f5ef;padding:15px 18px;border-radius:10px}
+.estimate p{font-size:14px;margin:4px 0}.estimate strong{font-weight:670}
+.bar{display:flex;overflow:hidden;background:#ecf0ea;border-radius:5px;height:20px;margin:4px 0 12px}
+.bar div{height:100%}#run{background:var(--accent)}#setup{background:repeating-linear-gradient(130deg,#8cb8a7,#8cb8a7 4px,#d0e0d8 4px,#d0e0d8 7px)}#base{background:var(--blue)}
+.key{font-size:14px;font-weight:650}.key span,.number{font-variant-numeric:tabular-nums}
+.legend{justify-content:flex-start;color:var(--muted);font-size:12px;margin-top:8px}
+input{width:100%;accent-color:var(--accent);margin:10px 0 0}.small strong{color:var(--ink)}
+.tagline{font-size:14px;margin-bottom:15px}
+details{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}summary{cursor:pointer;color:#344f4b;font-size:14px;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:10px 0}
+td,th{text-align:right;padding:8px 5px;border-bottom:1px solid #e5eae4}td:first-child,th:first-child{text-align:left}th{font-size:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.message{background:#f1f4ef;padding:12px 15px;border-radius:8px}
+.message code{display:block;color:var(--ink);font-size:14px;margin:7px 0 0}
+.selects{display:flex;gap:9px;flex-wrap:wrap;align-items:end;margin:12px 0}
+label{display:grid;gap:4px;font-size:12px}select{font-size:14px}
+#next{font-size:14px;color:white;border:0;padding:9px 15px;background:var(--ink)}
+.cases{display:grid;grid-template-columns:116px repeat(8,1fr);font:15px ui-monospace,monospace;text-align:center;gap:4px;align-items:center;margin-top:12px}
+.cases>span{font:13px system-ui,sans-serif;text-align:left}
+.cases b{border-radius:4px;background:#ebf3ee;padding:6px 1px;font-weight:600}.cases i{font-size:13px;color:var(--muted);font-style:normal;padding:6px 0}
+.cases b.fail{background:#fbe4d5;color:var(--hot)}pre{white-space:pre-wrap;font-size:14px}
+#why{border-left:3px solid #cb774d;padding-left:12px;font-size:14px;margin:14px 0 0}
+footer{padding:0 2px}
+@media(max-width:760px){.hero,.calc{grid-template-columns:1fr;gap:16px}.metric{padding:0 12px}.metric strong{font-size:21px}main{padding:18px 14px}.card{padding:16px 14px}.grid{grid-template-columns:1fr}.hero{margin:20px 0}.topline{gap:6px}.metrics{grid-template-columns:1fr;gap:12px;padding:14px 0}.metric{padding:0;grid-template-columns:1fr auto;align-items:center}.metric+.metric{border:0;border-top:1px solid var(--line);padding-top:10px}.metric .small{grid-column:1/3}.spelling{padding:16px}.words span{font-size:18px;padding:5px 7px}.cases{grid-template-columns:56px repeat(8,1fr);gap:2px;font-size:13px}.cases>span{font-size:11px}.cases i{font-size:11px;letter-spacing:-1px}header .small{max-width:145px;text-align:right}table{font-size:12px}th,td{padding:6px 2px}.tag{font-size:10px}select{padding:7px 8px}.message code{font-size:13px}.selector button{padding:6px 8px}}
+</style></head>
+<body><main>
+<header><div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span>VMV / 2.8</div><span class="small">Spelling experiment · 31 Dec 2026</span></header>
+<section class="hero">
+<div><h1>What would two models write?</h1><p>GPT-6.3 Astra and GPT-6.2 Sol chose the same spelling independently. It saved tokens in use, but JSON cost less over the full experiment.</p></div>
+<div class="spelling"><div class="tag">The agreed example</div><div class="words" aria-label="XYZ2031X1320"><span>XY</span><span>Z2031</span><span>X1320</span></div>
+<p>Compare X and Y. If equal, use Z to index 2031. Otherwise use X to index 1320. Counting starts at zero.</p>
+<p>For input <b>112</b>, X and Y match. Position 2 in 2031 gives <b>3</b>.</p></div>
+</section>
+<div class="topline"><div class="legend"><b class="g">● VMV 2.8</b><b class="j">● Compact JSON</b></div><div class="selector"><button aria-pressed="true" id="o">o200k</button><button aria-pressed="false" id="q">Qwen3</button></div></div>
+<div class="metrics" style="margin-top:10px">
+<div class="metric"><div class="tag">Exact transfers</div><strong id="accuracy"></strong><div class="small">Out of 48 each, across both directions</div></div>
+<div class="metric"><div class="tag">Tokens in use</div><strong id="traffic"></strong><div class="small" id="saving"></div></div>
+<div class="metric"><div class="tag">Total tokens</div><strong id="overall"></strong><div class="small" id="added"></div></div>
+</div>
+<section class="card">
+<div class="row"><h2>When would the design pay for itself?</h2><span class="tag" id="mode">Measured</span></div>
+<p class="tagline">Tokens per correct transfer, with one initial design exchange. Lower is better.</p>
+<div class="calc"><div>
+<div class="key g">VMV 2.8 <span id="pcost"></span></div><div class="bar"><div id="run"></div><div id="setup"></div></div>
+<div class="key j">Compact JSON <span id="jcost"></span></div><div class="bar"><div id="base"></div></div>
+<div class="small">Stripes show the share spent designing the notation.</div>
+</div>
+<div class="estimate"><div class="row"><strong id="mix"></strong><button class="small" id="reset">Reset</button></div><input id="n" aria-label="Repetitions of this mix of batches" type="range" min="1" max="12" value="1">
+<p id="interpret"></p></div></div>
+<p class="small" id="crossover"></p>
+<details><summary>See the token accounting</summary><table><thead><tr><th>Stage</th><th class="g">VMV 2.8</th><th class="j">JSON</th></tr></thead><tbody id="account"></tbody></table>
+<p class="small">The learner prompt contains the teacher’s message. Counting both charges for producing and receiving it. All visible prompts and replies in the design exercise are charged once to VMV. Hidden reasoning and platform instructions are outside the counts.</p></details>
+</section>
+<section class="card">
+<h2>Same tasks, same two models</h2><p class="tagline">Both models taught each other 24 distinct rules. An exact transfer requires eight correct answers on previously unseen inputs.</p>
+<table><thead><tr><th>Batch</th><th class="g">VMV exact</th><th class="j">JSON exact</th><th>VMV tokens</th><th>JSON tokens</th></tr></thead><tbody id="batches"></tbody></table>
+<p class="small">These totals cover use after design. Each size had different rules and only two teaching directions. The experiment cannot isolate a general effect of batch size.</p>
+</section>
+<section class="card">
+<div class="row"><h2>Inspect a transfer</h2><span class="tag" id="status"></span></div>
+<div class="selects"><label>Batch<select id="size"><option>4</option><option>8</option><option>12</option></select></label>
+<label>Teacher → learner<select id="dir"><option value="a">Astra → Sol</option><option value="s">Sol → Astra</option></select></label>
+<label>Rule<select id="item"></select></label><button id="next">Next mismatch →</button></div>
+<div class="grid"><div class="message"><b class="g">VMV teacher</b><code id="pairmsg"></code></div><div class="message"><b class="j">JSON teacher</b><code id="jsonmsg"></code></div></div>
+<div class="cases" id="cells"></div>
+<p id="why" aria-live="polite"></p>
+<details><summary>Show the teacher’s examples and target</summary><p class="small">Each group contains X, Y, Z and the result. Both teachers saw the same examples.</p><pre id="ex"></pre><div class="small">One correct spelling in each format</div><pre id="canon"></pre></details>
+</section>
+<footer>This offline replay contains 30 model sessions, including six for design. Qwen3 is a second tokenizer. No model is running inside this page. A single extra correct transfer is too small to establish a reliable advantage.</footer>
+</main>
+<script>
+const data=/*DATA*/
+const $=id=>document.getElementById(id),s=data.summary,fmt=x=>x.toLocaleString('en-US')
+const dual=(a,b)=>'<span class="g">'+fmt(a)+'</span> <span class="between">/</span> <span class="j">'+fmt(b)+'</span>'
+let tok='o200k'
+const table=(id,rows)=>{$(id).innerHTML=rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}
+function measure(){
+ const p=s.pair[tok],j=s.json[tok]
+ $('o').setAttribute('aria-pressed',tok==='o200k');$('q').setAttribute('aria-pressed',tok==='qwen')
+ $('accuracy').innerHTML=dual(s.pair.exact,s.json.exact)
+ $('traffic').innerHTML=dual(p.traffic,j.traffic)
+ $('overall').innerHTML=dual(p.full,j.full)
+ $('saving').textContent='VMV used '+(100*(1-p.traffic/j.traffic)).toFixed(1)+'% fewer tokens after design.'
+ $('added').textContent='Includes '+fmt(p.setup)+' to develop VMV.'
+ table('account',['Teacher prompts','Rules sent','Learner prompts','Learner answers','Design','Total'].map((v,i)=>[v,fmt([...p.parts,p.setup,p.full][i]),fmt([...j.parts,j.setup,j.full][i])]))
+ table('batches',Object.entries(data.batches).map(([n,g])=>[n+' rules',g.pair.exact+'/'+g.pair.handoffs,g.json.exact+'/'+g.json.handoffs,fmt(g.pair[tok].traffic),fmt(g.json[tok].traffic)]))
+ projection()
+}
+function projection(){
+ const n=+$('n').value,p=s.pair[tok],j=s.json[tok],fixed=p.setup/(n*s.pair.exact),per=p.traffic/s.pair.exact,other=j.full/s.json.exact
+ const w=100/Math.max(p.full/s.pair.exact,other)
+ $('pcost').textContent=(per+fixed).toFixed(2)
+ $('jcost').textContent=other.toFixed(2)
+ $('run').style.width=(w*per)+'%';$('setup').style.width=(w*fixed)+'%';$('base').style.width=(w*other)+'%'
+ $('mode').textContent=n===1?'Measured':'Projection'
+ $('mix').textContent=(48*n)+' transfers per format'
+ $('interpret').textContent=(n===1?'In the recorded run, ':'If the same mix ran '+n+' times, ')+(per+fixed<other?'VMV':'JSON')+(n===1?' cost ':' would cost ')+Math.abs(other-per-fixed).toFixed(2)+' fewer tokens per success.'
+ $('crossover').textContent='VMV first costs less per success at '+(48*s.first_cheaper_mix[tok])+' attempted transfers if these exact rates and costs persist. Only 48 were observed per format.'
+}
+const get=(n,f,d,i)=>data.sessions.find(r=>r.key===n+'-'+f+'-'+d).rows[i-1]
+const failures=[]
+for(const n of [4,8,12])for(const dir of ['a','s'])for(let i=1;i<=n;i++)if(!get(n,'pair',dir,i).exact||!get(n,'json',dir,i).exact)failures.push([n,dir,i])
+function pick(n,dir,i){
+ $('size').value=n;$('dir').value=dir
+ $('item').replaceChildren()
+ for(let j=1;j<=n;j++)$('item').add(new Option(String(j),j))
+ $('item').value=Math.min(i,n)
+ inspect()
+}
+function inspect(){
+ const n=+$('size').value,d=$('dir').value,i=+$('item').value
+ const c=data.cases[n][i-1],p=get(n,'pair',d,i),j=get(n,'json',d,i)
+ $('status').textContent='VMV '+p.digits+'/8 · JSON '+j.digits+'/8'
+ $('pairmsg').textContent=p.sent;$('jsonmsg').textContent=j.sent
+ const grid=$('cells');grid.replaceChildren()
+ for(const [label,vals] of [['Input',c.queries.split(' ')],['Target',c.gold],['VMV rule',p.implied],['VMV reply',p.received],['JSON rule',j.implied],['JSON reply',j.received]]){
+   const a=document.createElement('span');a.textContent=label;grid.append(a)
+   Array.from(vals).forEach((x,k)=>{
+    const el=document.createElement(label==='Input'?'i':'b')
+    if(label!=='Input'&&x!==c.gold[k])el.className='fail'
+    el.textContent=x;grid.append(el)
+   })
+ }
+ const how=(name,r)=>name+(r.exact?' was exact.':r.teacher_ok?' had a correct rule but the learner made a mistake.':' had an incorrect rule that the learner followed faithfully.')
+ $('why').textContent=how('VMV',p)+' '+how('JSON',j)
+ $('ex').textContent=c.examples;$('canon').textContent=c.rule.join('')+'\n'+JSON.stringify(c.rule)
+}
+$('next').onclick=()=>{const k=failures.findIndex(([n,d,i])=>n===+$('size').value&&d===$('dir').value&&i===+$('item').value);pick(...failures[(k+1)%failures.length])}
+$('dir').onchange=inspect;$('item').onchange=inspect;$('size').onchange=()=>pick(+$('size').value,$('dir').value,1)
+$('n').oninput=projection;$('reset').onclick=()=>{$('n').value=1;projection()}
+$('q').onclick=()=>{tok='qwen';measure()};$('o').onclick=()=>{tok='o200k';measure()}
+measure();pick(...failures[0])
+</script></body></html>

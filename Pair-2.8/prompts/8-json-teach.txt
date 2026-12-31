@@ -1,0 +1,11 @@
+No tools or external help. Infer one rule per line from examples XYZr where r is the result. Inputs X,Y,Z are digits 0–3. Each rule compares two distinct inputs for equality. Each branch maps one input through a permutation of 0123 in input order. Format example for X=Y, then Z via 2031, else X via 1320.
+Compact JSON ["X","Y","Z","2031","X","1320"]
+Return only the rules, one per line in order, no numbering or fences.
+3230 3321 2121 0230 3310 0220 2312 0131 0033 3003 2023 2202
+0102 3021 3333 3203 1112 3233 2310 0300 3320 3220 0021 1001
+0010 2032 1132 2201 0321 3203 0223 1123 2100 3032 0100 3002
+1122 1023 3231 2102 1320 2310 3113 2231 3222 3001 2033 3330
+1221 0102 3022 0120 1231 3102 3130 1111 2113 2023 3112 1331
+3012 1123 0231 1031 3312 2023 3110 1331 1212 0113 0100 2332
+3101 2200 2300 3321 0122 0022 2321 0000 1112 1213 1223 1203
+2210 3303 1003 0022 0132 2023 0311 2112 0200 1111 2003 3102
